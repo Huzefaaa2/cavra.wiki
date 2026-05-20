@@ -1130,5 +1130,9 @@ Completed implementation:
 
 Validation:
 - `node --check apps/sandbox-ui/sandbox.js`
+- `python3 -m ruff check src tests`
+- `bash scripts/validate-boundaries.sh .`
+- `git diff --check`
+- `python3 -m pytest -q`
 
 Recommended next issue: add scheduled recurrence automation workers for retry plans, owner digests, suppression trends, and notification follow-up.
