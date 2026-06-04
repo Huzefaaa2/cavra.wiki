@@ -34,11 +34,6 @@ Initial private implementation status:
 - archive alert smoke-test execution jobs and post-delivery dashboard assertions
 - archive alert smoke-test scheduling, evidence export, and customer-facing deployment verification reports
 - archive alert verification report delivery routing and customer-success handoff automation
-- archive alert verification summary retry health acknowledgement persistence and trend delivery retry planning
-- archive alert verification acknowledgement trend reporting, delivery retry workers, and retry worker health
-- archive alert verification acknowledgement trend health alert routing, acknowledgements, and persistence
-- archive alert verification acknowledgement trend closure summaries, delivery dashboards, and final rollout reports
-- archive alert verification final rollout report routing, handoff tracking, delivery dashboards, retry planning, retry workers, and persistence
 - audit-event persistence
 - connector handoff dispatcher interfaces
 - private CI workflow
@@ -79,15 +74,3 @@ cavra-enterprise/
 The private package can plug into public CAVRA through dynamic import of
 `cavra_enterprise`, Enterprise plugin manifests, private Docker images, and
 private license validation.
-
-## Public-Safe Batch Sync
-
-Last synchronized private implementation batch: private PRs #35-#44.
-
-This wiki records Enterprise capability progress only. Enterprise source code,
-private connector implementations, customer data, credentials, policy packs,
-and SaaS/license-service logic remain outside the public Community repository.
-
-Next private implementation theme: final rollout acknowledgements, trend
-reporting, and release-readiness evidence for archive alert verification
-closure workflows.
