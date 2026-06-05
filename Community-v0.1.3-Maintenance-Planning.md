@@ -11,6 +11,9 @@ Node 24 readiness and release-verification freshness. It does not add
 Enterprise source code, private SaaS logic, paid policy packs, license signing
 keys, customer records, or private trial package internals.
 
+The GitHub Actions Node 24 readiness scope covers Community CI, security scan,
+release build, and release verification workflows.
+
 ## Public Boundary
 
 This planning artifact is public Community release evidence only. Enterprise
@@ -25,7 +28,7 @@ credentials, and signing keys must remain outside the public repository.
 | `.github/workflows/community-ci.yml` | Uses `actions/checkout@v6`, `actions/setup-python@v6`, and sets `FORCE_JAVASCRIPT_ACTIONS_TO_NODE24`. | Ready |
 | `.github/workflows/security-scan.yml` | Uses `actions/checkout@v6`, `actions/setup-python@v6`, and sets `FORCE_JAVASCRIPT_ACTIONS_TO_NODE24`. | Ready |
 | `.github/workflows/release-community.yml` | Uses `actions/checkout@v6`, `actions/setup-python@v6`, and sets `FORCE_JAVASCRIPT_ACTIONS_TO_NODE24`. | Ready |
-| `.github/workflows/verify-community-release.yml` | Uses `actions/checkout@v6`, `actions/setup-python@v6`, sets `FORCE_JAVASCRIPT_ACTIONS_TO_NODE24`, and defaults to the current v0.1.2 release artifacts. | Ready |
+| `.github/workflows/verify-community-release.yml` | Uses `actions/checkout@v6`, `actions/setup-python@v6`, sets `FORCE_JAVASCRIPT_ACTIONS_TO_NODE24`, and defaults to the current v0.1.3 release artifacts. | Ready |
 
 ## Release Candidate Checklist
 
@@ -57,4 +60,4 @@ launch preparation.
 
 ## Next Recommendation
 
-Publish Community v0.1.3 maintenance release after GitHub Actions Node 24 readiness and workflow verification are complete.
+Start Community v1.0.0 stabilization planning from the completed Node 24 readiness baseline with release signing, reproducible provenance, GA announcement readiness, and final operator evidence.

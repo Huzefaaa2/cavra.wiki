@@ -91,4 +91,4 @@ and customer-specific deployment logic out of the public Community repository.
 
 ## Next Recommendation
 
-Publish Community v0.1.3 maintenance release after GitHub Actions Node 24 readiness and workflow verification are complete.
+Start Community v1.0.0 stabilization planning from the completed Node 24 readiness baseline with release signing, reproducible provenance, GA announcement readiness, and final operator evidence.
