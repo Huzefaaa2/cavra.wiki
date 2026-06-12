@@ -8,6 +8,41 @@ Transparent CAVRA engineering agents may execute implementation work for these p
 
 CAVRA becomes the enterprise runtime authority layer for AI coding agents. Enterprises can safely adopt Claude Code, GitHub Copilot, OpenAI Codex, Cursor, Gemini CLI, AWS Q Developer, MCP tools, Terraform, Kubernetes, cloud CLI, and AI-assisted CI/CD because CAVRA governs sensitive agent actions before execution and produces audit-ready evidence after every decision.
 
+## AI Security Posture Dashboard Roadmap
+
+The next major Enterprise product surface is the CAVRA AI Security Posture
+Dashboard. The current Community Evidence Console is a public-safe demo and
+local evidence surface; it is not yet a production-grade real-time AISPM
+dashboard. The Enterprise roadmap tracks live agent observability, prompts,
+reasoning traces, tool calls, execution timelines, risk and violation queues,
+drift detection, approval workflows, RBAC-scoped governance, full trace replay,
+SOC 2-style audit logs, kill switches, policy toggles, and runtime overrides.
+
+Community should provide a static-hostable demo and local activity view with
+clear data provenance labels. Enterprise should provide authenticated,
+multi-tenant, near-real-time posture visibility with private ingestion,
+centralized retention, compliance exports, and control-plane actions.
+
+Phase A has started with a public-safe dashboard contract, packaged schema,
+sample dashboard payload, and read-only Community API endpoints for posture,
+agent summaries, risk findings, and execution timeline. Phase B has started
+with a static-hostable `AI Posture` portal route that reads `/aispm/posture`
+when an API base is configured and otherwise labels deterministic sample data.
+Phase B hardening now includes Community-safe control coverage, near-miss
+queues, public-safe trace replay packets, public-safe approval lineage, and
+public-safe behavior fingerprints, policy context gaps, and pre-action risk
+forecasts, intent-to-action drift, tool-chain risk graphing, agent blast-radius mapping, and control coverage heatmap views through
+`/aispm/control-coverage`, `/aispm/near-misses`,
+`/aispm/trace-replay/{session_id}`, `/aispm/approval-lineage`,
+`/aispm/behavior-fingerprints`, `/aispm/policy-context-gaps`, and
+`/aispm/pre-action-risk-forecasts`, `/aispm/intent-action-drift`, `/aispm/tool-chain-graph`, `/aispm/agent-blast-radius`, and `/aispm/control-coverage-heatmap`;
+Enterprise still owns live
+organization-wide coverage, streaming, full trace replay, private behavior
+baselines, private context enrichment, private asset/dependency/identity
+forecasting, prompt-derived semantic intent extraction, private workflow
+correlation, raw tool payload graphing, public-safe agent blast-radius and control coverage heatmap rollups, private topology enrichment, cross-system execution traces, private IdP/RBAC context, and control-plane actions.
+See `docs/ai-security-posture-dashboard-contract.md`.
+
 ## Current Enterprise Batch Sync
 
 Status: public-safe documentation synchronized after private Enterprise PRs

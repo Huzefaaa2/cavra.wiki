@@ -12,10 +12,62 @@ Activity endpoints:
 - `GET /decisions`: list persisted decisions with optional `session_id`, `agent_id`, `repository`, `policy_pack`, `decision`, `severity`, `action_type`, `limit`, and `offset` filters.
 - `POST /decisions`: evaluate an action and persist the resulting decision.
 - `GET /decisions/{decision_id}`: fetch one decision.
+- `GET /aispm/dashboard/contract`: describe the public-safe AISPM dashboard contract and Community/Enterprise boundaries.
+- `GET /aispm/dashboard/sample`: return deterministic public-safe AISPM sample data for demos and static portal use.
+- `GET /aispm/posture`: derive a posture overview, agent summaries, findings, timeline, control coverage, near misses, and control-plane readiness from local activity metadata.
+- `GET /aispm/agents`: list AISPM agent coverage summaries.
+- `GET /aispm/findings`: list AISPM risk findings derived from stored CAVRA decisions.
+- `GET /aispm/timeline`: list AISPM execution timeline events derived from sessions and decisions.
+- `GET /aispm/control-coverage`: list observed Community control coverage by sensitive data, infrastructure, MCP/tool, source-control, runtime-command, and general policy surfaces.
+- `GET /aispm/control-coverage-heatmap`: return a public-safe heatmap of control coverage by agent, repository, and control surface from local activity metadata.
+- `GET /aispm/near-misses`: list warned, approval-gated, or attested risky actions that should be reviewed before they become incidents.
+- `GET /aispm/trace-replay/{session_id}`: return a public-safe replay packet for one local activity session with sensitive targets summarized and raw prompt, reasoning, tool output, and customer context locked to Enterprise.
+- `GET /aispm/approval-lineage`: return public-safe "who approved what" approval lineage from the local approval store with human actors reduced to role labels and private IdP/RBAC context locked to Enterprise.
+- `GET /aispm/behavior-fingerprints`: return public-safe behavior fingerprints and drift signals from local activity metadata with raw prompts, reasoning traces, tool output, private baselines, and customer context locked to Enterprise.
+- `GET /aispm/policy-context-gaps`: return public-safe policy-invisible risk findings for decisions missing environment, owner, data, change-window, criticality, approval-route, or trust-tier context.
+- `GET /aispm/pre-action-risk-forecasts`: return public-safe pre-action forecasts for projected blast radius, likely impact, and required controls from local decision metadata.
+- `GET /aispm/intent-action-drift`: return public-safe intent-to-action drift signals by comparing declared intent metadata with observed action, target, control surface, and policy outcome.
+- `GET /aispm/tool-chain-graph`: return a public-safe graph of agent, tool, redacted target, policy, and risky execution edges from local decision metadata.
+- `GET /aispm/agent-blast-radius`: return a public-safe per-agent blast-radius map from observed repositories, targets, tools, policy packs, control surfaces, approval paths, and evidence references.
+- `GET /aispm/evidence-confidence`: return a public-safe evidence confidence drilldown that classifies decision/session evidence as signed, activity-reference, sample, metadata-only, or missing evidence.
+- `GET /aispm/evidence-freshness`: return a public-safe evidence freshness and retention SLO packet that flags stale evidence, missing timestamps, and retention-reference gaps.
+- `GET /aispm/executive-risk-narrative`: return a deterministic public-safe CSO/CISO narrative from local posture metrics, top risks, evidence SLO status, and recommended actions.
+- `GET /aispm/replay-to-policy-draft`: return a public-safe read-only draft policy pack generated from normalized replay decisions, with private prompt, reasoning, ticket, asset, simulation, and write-back automation locked to Enterprise.
+- `GET /aispm/replay-to-policy-tests`: return a public-safe read-only policy test fixture export for replay-derived draft controls, with private prompt, reasoning, tool-payload, ticket, tenant-history simulation, and CI write-back locked to Enterprise.
+- `POST /aispm/replay-to-policy-review-packet/validate`: validate a replay-to-policy review packet against the packaged Community schema and semantic consistency checks before PR or auditor attachment.
+- `POST /aispm/replay-to-policy-ci-gate-readiness/validate`: validate a replay-to-policy CI gate readiness packet against the packaged Community schema and required check/template metadata before production gate rollout.
 
 Default activity path: `.cavra/api/activity.json`.
 
 Set `CAVRA_ACTIVITY_STORE` to override the JSON path. Set `CAVRA_ACTIVITY_DB` to use SQLite-backed activity persistence. `GET /console/config` includes `activity_mode`.
+The AISPM endpoints are Community-safe local/sample surfaces. Community control coverage heatmaps use normalized local decision metadata only; repository owners, identity-provider claims, permission matrices, environment criticality, CMDB service mapping, and live organization baselines remain Enterprise-only. Community trace
+replay reconstructs normalized decision steps only, and Community behavior
+fingerprints use normalized decisions, action types, repositories, control
+surfaces, and evidence references only. Community policy context gaps can flag
+missing business metadata but do not enrich from private CMDB, data catalog,
+identity-provider, cloud inventory, ticketing, or change-calendar systems.
+Community replay-to-policy draft authoring converts normalized local decisions
+into read-only candidate policy controls and does not write to policies.
+Prompt-derived authoring, reasoning analysis, raw tool payloads, ticket and
+asset enrichment, policy simulation against tenant history, and automated
+write-back remain Enterprise-only. Community replay-to-policy test exports are
+review-only JSON fixtures and do not run private tenant simulation or write CI
+files. Community replay-to-policy review packet validation checks public-safe
+JSON only and does not approve, publish, mutate, enrich, or submit policy
+changes. Community CI gate readiness validation checks public-safe readiness
+JSON and optional repository template files only; private branch-protection
+write-back, tenant policy distribution, and connector configuration remain
+Enterprise-only. Community pre-action forecasts are metadata forecasts only; private asset
+graphs, dependency graphs, identity blast radius, cloud inventory, runtime
+state, and prompt-intent context remain Enterprise-only. Community
+intent-to-action drift uses declared intent metadata only; raw prompts,
+reasoning traces, conversation history, private ticket context, full tool
+payloads, and semantic intent models remain Enterprise-only. Community tool-chain graphs use safe node and edge summaries only; raw tool request bodies, tool results, connector spans, cross-system call graphs, and private network targets remain Enterprise-only. Community agent blast-radius maps use normalized reach summaries only; private asset graphs, identity permission graphs, cloud account inventories, dependency graphs, secret names, and customer topology remain Enterprise-only. Community evidence confidence drilldowns inspect evidence reference metadata only; raw evidence payloads, private artifact contents, signature trust chains, external ticket payloads, customer data, and tenant evidence stores remain Enterprise-only. Community evidence freshness SLOs inspect local timestamps and reference patterns only; immutable archive probes, object-lock status, KMS health, lifecycle policies, external archive metadata, and auditor export manifests remain Enterprise-only. Community executive risk narratives are deterministic summaries from local posture, top-risk, and evidence SLO metrics only; AI-generated board summaries, private business context, customer impact, trend history, and tenant benchmarking remain Enterprise-only. Live prompt
+traces, model reasoning, raw tool output, tool-call graphing, private behavior
+baselines, private context enrichment, private identity-provider claims,
+organization-wide coverage, multi-tenant retention, kill switch, policy
+toggles, runtime overrides, and compliance exports remain Enterprise
+capabilities.
 
 ## Repository Inventory and Policy Rollout
 
