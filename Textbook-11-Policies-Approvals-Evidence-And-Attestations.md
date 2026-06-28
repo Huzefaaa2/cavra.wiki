@@ -153,7 +153,7 @@ Use approvals when:
 - The policy requires human review.
 - The organization needs external change-management evidence.
 
-See [Approval Workflows](Approval-Workflows.md).
+See [Approval Workflows](Approval-Workflows).
 
 Approval command path:
 
@@ -226,4 +226,4 @@ Common causes:
 
 ## What's Next
 
-Read [Operations, Integrations, And Deployment Patterns](Textbook-12-Operations-Integrations-And-Deployment-Patterns.md) for integration patterns, then [Policy Language Reference](Textbook-15-Policy-Language-Reference.md) for complete policy syntax.
+Read [Operations, Integrations, And Deployment Patterns](Textbook-12-Operations-Integrations-And-Deployment-Patterns) for integration patterns, then [Policy Language Reference](Textbook-15-Policy-Language-Reference) for complete policy syntax.

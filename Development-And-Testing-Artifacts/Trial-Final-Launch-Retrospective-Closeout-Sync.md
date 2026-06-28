@@ -103,7 +103,7 @@ implementation details.
 ## Next Recommendation
 
 Roadmap status audit and next-batch planning are now documented in
-[Roadmap-Status-Audit-And-Next-Batch.md](Roadmap-Status-Audit-And-Next-Batch.md).
+[Roadmap-Status-Audit-And-Next-Batch.md](Roadmap-Status-Audit-And-Next-Batch).
 
 Next, implement the public policy signing key workflow with tests and
 documentation, then continue the Community GA Control Hardening batch.

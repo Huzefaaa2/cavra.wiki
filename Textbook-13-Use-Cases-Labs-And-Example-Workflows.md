@@ -138,7 +138,7 @@ Success criteria:
   reviewers.
 - Trial closeout does not leave stale package or license access behind.
 
-Use [CAVRA Trial Field Guide](CAVRA-Trial-Field-Guide.md) while running this
+Use [CAVRA Trial Field Guide](CAVRA-Trial-Field-Guide) while running this
 lab. It is the operating handbook for access request, license handling,
 guided labs, evidence review, AISPM/report review, and closeout.
 
@@ -254,4 +254,4 @@ Then open the sandbox and identify where the same story appears in the dashboard
 
 ## What's Next
 
-Read [Reference Appendices](Textbook-14-Reference-Appendices.md) for canonical references, then use [Policy Language Reference](Textbook-15-Policy-Language-Reference.md) and [Troubleshooting And FAQ](Textbook-16-Troubleshooting-And-FAQ.md) as working field guides.
+Read [Reference Appendices](Textbook-14-Reference-Appendices) for canonical references, then use [Policy Language Reference](Textbook-15-Policy-Language-Reference) and [Troubleshooting And FAQ](Textbook-16-Troubleshooting-And-FAQ) as working field guides.

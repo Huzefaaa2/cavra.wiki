@@ -22,7 +22,7 @@ CAVRA uses an open-core architecture. The public repository contains the Communi
 
 Community Edition includes local governance and public-safe workflows. Enterprise features include organization-wide identity, live connectors, tenant isolation, private policy packs, central dashboards, compliance reporting, production report delivery, and live AISPM ingestion.
 
-See [Edition Boundaries](Edition-Boundaries.md) and [Private Enterprise Repo Plan](Private-Enterprise-Repo-Plan.md) for detailed separation.
+See [Edition Boundaries](Edition-Boundaries) and [Private Enterprise Repo Plan](Private-Enterprise-Repo-Plan) for detailed separation.
 
 ## Runtime Planes
 
@@ -80,4 +80,4 @@ CAVRA Community Edition lets a team learn the operating model locally. A typical
 
 ## What's Next
 
-Read [Editions, Licensing, And Feature Boundaries](Textbook-04-Editions-Licensing-And-Feature-Boundaries.md) to choose the right operating model.
+Read [Editions, Licensing, And Feature Boundaries](Textbook-04-Editions-Licensing-And-Feature-Boundaries) to choose the right operating model.

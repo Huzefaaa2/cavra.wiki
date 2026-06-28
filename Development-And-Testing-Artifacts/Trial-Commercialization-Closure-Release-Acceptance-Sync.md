@@ -76,7 +76,7 @@ implementation details.
 ## Next Recommendation
 
 Private commercialization closure final closeout evidence is now documented in
-[Trial-Commercialization-Closure-Final-Closeout-Sync.md](Trial-Commercialization-Closure-Final-Closeout-Sync.md).
+[Trial-Commercialization-Closure-Final-Closeout-Sync.md](Trial-Commercialization-Closure-Final-Closeout-Sync).
 Next, add private commercial launch-readiness handoff evidence so final
 closeout packages can move into launch-readiness, release governance, support,
 customer-success, and commercial leadership handoff without exposing customer

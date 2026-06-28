@@ -102,7 +102,7 @@ jq '{active_key_id, algorithm, signing_required, controls}' \
   go/cavra-runtime/dist/go-runtime-v0.1.0/cavra-runtime.signing-operations.json
 ```
 
-`cavra release verify-go-package` requires `cavra-runtime.signing-operations.json`. The verifier checks that the manifest declares the active signing key ID, Ed25519 signing, private-key public repository boundaries, quarterly or incident-triggered key rotation, replacement-key overlap guidance, emergency revocation evidence, and replacement package actions. See [release-signing-operations.md](release-signing-operations.md).
+`cavra release verify-go-package` requires `cavra-runtime.signing-operations.json`. The verifier checks that the manifest declares the active signing key ID, Ed25519 signing, private-key public repository boundaries, quarterly or incident-triggered key rotation, replacement-key overlap guidance, emergency revocation evidence, and replacement package actions. See [release-signing-operations.md](Release-Signing-Operations).
 
 Inspect managed endpoint deployment guidance before publishing binaries into runner images, Jamf, Intune, Linux endpoint management, or restricted workstation channels:
 

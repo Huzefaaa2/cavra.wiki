@@ -216,4 +216,4 @@ mcp_trust:
 
 ## What's Next
 
-Next, read [Troubleshooting Playbook](Textbook-16-Troubleshooting-And-FAQ.md) to diagnose policy, evidence, connector, GUI, and AISPM issues in a production-like workflow.
+Next, read [Troubleshooting Playbook](Textbook-16-Troubleshooting-And-FAQ) to diagnose policy, evidence, connector, GUI, and AISPM issues in a production-like workflow.

@@ -38,10 +38,10 @@ Community AISPM is public-safe. It includes static samples, schemas, public cont
 
 Community references:
 
-- [AI Security Posture Dashboard Contract](AI-Security-Posture-Dashboard-Contract.md)
-- [AISPM Dashboard Roadmap](AISPM-Dashboard-Roadmap.md)
-- [AISPM CSO Report Center](AISPM-CSO-Report-Center.md)
-- [AISPM Report Center Enterprise Readiness](AISPM-Report-Center-Enterprise-Readiness.md)
+- [AI Security Posture Dashboard Contract](AI-Security-Posture-Dashboard-Contract)
+- [AISPM Dashboard Roadmap](AISPM-Dashboard-Roadmap)
+- [AISPM CSO Report Center](AISPM-CSO-Report-Center)
+- [AISPM Report Center Enterprise Readiness](AISPM-Report-Center-Enterprise-Readiness)
 
 ## Enterprise AISPM
 
@@ -143,4 +143,4 @@ AISPM should be reviewed on a recurring cadence:
 
 ## What's Next
 
-Read [Policies, Approvals, Evidence, And Attestations](Textbook-11-Policies-Approvals-Evidence-And-Attestations.md) to connect AISPM posture back to the decision and evidence mechanics.
+Read [Policies, Approvals, Evidence, And Attestations](Textbook-11-Policies-Approvals-Evidence-And-Attestations) to connect AISPM posture back to the decision and evidence mechanics.

@@ -93,7 +93,7 @@ curl http://127.0.0.1:8000/runtime/go-pilot/rollback-readiness
 curl http://127.0.0.1:8000/deployment/production-readiness
 ```
 
-Production readiness includes a `go_backend_rollback` section and a `go_backend_rollback_controls` check. `not_requested` is acceptable when promoted mode is not configured. `needs_attention` blocks readiness when promoted mode is requested without an approved rollback plan. Rehearsal evidence is documented in [Go backend rollback rehearsal evidence](go-backend-rollback-rehearsal.md).
+Production readiness includes a `go_backend_rollback` section and a `go_backend_rollback_controls` check. `not_requested` is acceptable when promoted mode is not configured. `needs_attention` blocks readiness when promoted mode is requested without an approved rollback plan. Rehearsal evidence is documented in [Go backend rollback rehearsal evidence](Go-Backend-Rollback-Rehearsal).
 
 ## User Stories
 

@@ -151,4 +151,4 @@ Community Edition intentionally avoids storing private enterprise tenant data, l
 
 ## What's Next
 
-Read [Enterprise Edition User Guide](Textbook-07-Enterprise-Edition-User-Guide.md) if you need organization-wide controls, or [CAVRA CLI Command Reference](Textbook-08-CAVRA-CLI-Command-Reference.md) if you want deeper command coverage first.
+Read [Enterprise Edition User Guide](Textbook-07-Enterprise-Edition-User-Guide) if you need organization-wide controls, or [CAVRA CLI Command Reference](Textbook-08-CAVRA-CLI-Command-Reference) if you want deeper command coverage first.

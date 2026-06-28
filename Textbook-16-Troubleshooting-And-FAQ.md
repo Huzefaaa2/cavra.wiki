@@ -99,4 +99,4 @@ Yes, where GitHub renders SVG image assets. The diagrams in this textbook are SV
 
 ## What's Next
 
-Finish with [Conclusion: The Runtime Authority Revolution](Textbook-17-The-Runtime-Authority-Revolution.md), which turns the technical model into an operating call to action.
+Finish with [Conclusion: The Runtime Authority Revolution](Textbook-17-The-Runtime-Authority-Revolution), which turns the technical model into an operating call to action.

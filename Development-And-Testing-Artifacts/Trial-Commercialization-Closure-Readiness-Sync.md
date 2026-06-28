@@ -78,7 +78,7 @@ implementation details.
 
 Private commercialization closure release acceptance evidence is now documented
 in
-[Trial-Commercialization-Closure-Release-Acceptance-Sync.md](Trial-Commercialization-Closure-Release-Acceptance-Sync.md).
+[Trial-Commercialization-Closure-Release-Acceptance-Sync.md](Trial-Commercialization-Closure-Release-Acceptance-Sync).
 Next, add private commercialization closure final closeout evidence so accepted
 closure packages can be archived for release governance, commercial leadership,
 public-safe roadmap synchronization, and next-release planning without exposing

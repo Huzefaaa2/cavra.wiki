@@ -33,7 +33,7 @@ A production tenant needs:
 - Report delivery recipients.
 - Operating contacts and escalation routes.
 
-See [Tenant Onboarding Contract](Tenant-Onboarding-Contract.md), [Tenant Audit Store Operating Contract](Tenant-Audit-Store-Operating-Contract.md), and [Entitlement Status Contract](Entitlement-Status-Contract.md).
+See [Tenant Onboarding Contract](Tenant-Onboarding-Contract), [Tenant Audit Store Operating Contract](Tenant-Audit-Store-Operating-Contract), and [Entitlement Status Contract](Entitlement-Status-Contract).
 
 ## Evaluator Walkthrough
 
@@ -72,7 +72,7 @@ Use the trial license only inside the approved evaluation boundary:
 5. Close the evaluation by confirming license expiry or revocation, package
    access removal, feedback, blockers, and pilot decision.
 
-Use [CAVRA Trial Field Guide](CAVRA-Trial-Field-Guide.md) as the working
+Use [CAVRA Trial Field Guide](CAVRA-Trial-Field-Guide) as the working
 handbook. The guide gives trial users a complete proof-of-value use case: pick
 one repository or workflow, govern one risky AI-agent action, route one
 approval, generate evidence, review AISPM/report output, and close out the
@@ -149,7 +149,7 @@ After launch, Enterprise teams should use recurring operating reviews:
 - Security advisory drill.
 - Production readiness archive closeout.
 
-These reviews are described through the product contract pages and preserved historical records in [Development And Testing Artifacts](Development-And-Testing-Artifacts.md).
+These reviews are described through the product contract pages and preserved historical records in [Development And Testing Artifacts](Development-And-Testing-Artifacts).
 
 ## Check Your Understanding
 
@@ -159,4 +159,4 @@ These reviews are described through the product contract pages and preserved his
 
 ## What's Next
 
-Read [CAVRA CLI Command Reference](Textbook-08-CAVRA-CLI-Command-Reference.md) for command-level operation, then [AISPM Guide](Textbook-10-AISPM-Guide.md) for posture and reporting.
+Read [CAVRA CLI Command Reference](Textbook-08-CAVRA-CLI-Command-Reference) for command-level operation, then [AISPM Guide](Textbook-10-AISPM-Guide) for posture and reporting.

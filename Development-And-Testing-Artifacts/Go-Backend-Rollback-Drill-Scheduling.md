@@ -105,8 +105,8 @@ curl -X POST http://127.0.0.1:8000/runtime/go-pilot/rollback-drill-notifications
 
 The delivery endpoint builds `cavra.go-backend-pilot.rollback-drill-notification-plan.v1`, applies optional owner routing, maintenance windows, and owner calendars from `routing_policy`, emits `cavra.go_backend.rollback_drill.notification`, and indexes redacted connector delivery evidence as `release-connector-delivery` with source `go_backend_rollback_drill_notification`.
 
-Acknowledgement and escalation follow-up is documented in [Go Backend Rollback Drill Notification Escalation](go-backend-rollback-drill-notification-escalation.md).
-Owner routing and maintenance-window behavior is documented in [Go Backend Rollback Drill Routing](go-backend-rollback-drill-routing.md).
+Acknowledgement and escalation follow-up is documented in [Go Backend Rollback Drill Notification Escalation](Go-Backend-Rollback-Drill-Notification-Escalation).
+Owner routing and maintenance-window behavior is documented in [Go Backend Rollback Drill Routing](Go-Backend-Rollback-Drill-Routing).
 
 ## Evidence Console
 

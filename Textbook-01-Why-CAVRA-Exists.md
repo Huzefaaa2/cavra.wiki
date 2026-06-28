@@ -77,4 +77,4 @@ If traditional tools answer "what is wrong with the artifact?", CAVRA answers "s
 
 ## What's Next
 
-Read [The Runtime Authority Model](Textbook-02-Runtime-Authority-Model.md) to learn the actors, actions, decisions, and authority sources behind the control loop.
+Read [The Runtime Authority Model](Textbook-02-Runtime-Authority-Model) to learn the actors, actions, decisions, and authority sources behind the control loop.

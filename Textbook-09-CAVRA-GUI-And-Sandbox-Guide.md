@@ -85,7 +85,7 @@ Open the sandbox and answer these questions:
 
 ## Hosted Sandbox
 
-The public hosted sandbox is documented in [Hosted Sandbox Deployment](Hosted-Sandbox-Deployment.md). In production-like environments, configure API base URLs and CORS policies so the static UI can query backend decisions and evidence.
+The public hosted sandbox is documented in [Hosted Sandbox Deployment](Hosted-Sandbox-Deployment). In production-like environments, configure API base URLs and CORS policies so the static UI can query backend decisions and evidence.
 
 ## Check Your Understanding
 
@@ -95,4 +95,4 @@ The public hosted sandbox is documented in [Hosted Sandbox Deployment](Hosted-Sa
 
 ## What's Next
 
-Read [AISPM Guide](Textbook-10-AISPM-Guide.md) to understand how decisions and evidence become posture, findings, and reports.
+Read [AISPM Guide](Textbook-10-AISPM-Guide) to understand how decisions and evidence become posture, findings, and reports.

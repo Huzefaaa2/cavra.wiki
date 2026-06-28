@@ -26,7 +26,7 @@ split:
   production-observability, release-hardening, release-to-market, post-launch,
   release-retrospective, and final launch retrospective closeout evidence;
 - public-safe sync pages through
-  [Trial-Final-Launch-Retrospective-Closeout-Sync.md](Trial-Final-Launch-Retrospective-Closeout-Sync.md);
+  [Trial-Final-Launch-Retrospective-Closeout-Sync.md](Trial-Final-Launch-Retrospective-Closeout-Sync);
 - public tenant onboarding, entitlement, hosted policy registry,
   tenant-audit-store, billing/subscription, support handoff, SaaS operating
   automation, and customer operating closeout contracts;

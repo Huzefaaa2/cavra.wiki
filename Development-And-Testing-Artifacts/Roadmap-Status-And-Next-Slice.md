@@ -103,9 +103,9 @@ SaaS operating readiness rollup and public-safe documentation sync:
 - public tenant audit-store operating contract is delivered.
 - public billing/subscription boundary documentation is delivered.
 - public post-onboarding SaaS operating batch sync is delivered in
-  [post-onboarding-saas-operating-batch-sync.md](post-onboarding-saas-operating-batch-sync.md).
+  [post-onboarding-saas-operating-batch-sync.md](Post-Onboarding-SaaS-Operating-Batch-Sync).
 - public SaaS customer operating closeout batch sync is delivered in
-  [saas-customer-operating-closeout-batch-sync.md](saas-customer-operating-closeout-batch-sync.md).
+  [saas-customer-operating-closeout-batch-sync.md](SaaS-Customer-Operating-Closeout-Batch-Sync).
 - public customer operating dashboard and support handoff contracts are
   delivered in
   [architecture/customer-operating-dashboard-support-handoff-contract.md](../Customer-Operating-Dashboard-And-Support-Handoff-Contract).
@@ -117,7 +117,7 @@ yet fully production-complete. Remaining themes are:
 
 - production deployment guide validation across install, configuration,
   storage, backup, restore, CORS/API, and GitHub Pages portal checks is
-  delivered in [production-deployment-guide-validation.md](production-deployment-guide-validation.md).
+  delivered in [production-deployment-guide-validation.md](Production-Deployment-Guide-Validation).
 - Go enforcement plane production-path hardening is delivered in
   [Go-Enforcement-Production-Hardening](../Go-Enforcement-Production-Hardening)
   with Unix-socket transport, gRPC boundary planning, air-gapped packaging,
@@ -234,7 +234,7 @@ or provisioning secrets.
      promotion gate.
 
 7. Public docs/wiki sync. Delivered with
-   [post-onboarding-saas-operating-batch-sync.md](post-onboarding-saas-operating-batch-sync.md).
+   [post-onboarding-saas-operating-batch-sync.md](Post-Onboarding-SaaS-Operating-Batch-Sync).
    - Publish public-safe outcomes and update the phase log after the private
      operating-readiness batch.
 
@@ -261,7 +261,7 @@ or provisioning secrets.
       release acceptance.
 
 12. Public docs/wiki sync. Delivered with
-    [saas-customer-operating-closeout-batch-sync.md](saas-customer-operating-closeout-batch-sync.md).
+    [saas-customer-operating-closeout-batch-sync.md](SaaS-Customer-Operating-Closeout-Batch-Sync).
     - Publish public-safe outcomes and update the phase log after the private
       customer operating closeout batch.
 
@@ -284,7 +284,7 @@ or provisioning secrets.
       revocation references without storing license keys or registry secrets.
 
 16. Public docs/wiki sync. Delivered with
-    [trial-license-evaluator-access-sync.md](trial-license-evaluator-access-sync.md).
+    [trial-license-evaluator-access-sync.md](Trial-License-Evaluator-Access-Sync).
     - Publish public-safe outcomes after the private trial license and evaluator
       access workflow.
 
@@ -295,7 +295,7 @@ or provisioning secrets.
       source code.
 
 18. Public docs/wiki sync. Delivered with
-    [trial-access-expiry-sync.md](trial-access-expiry-sync.md).
+    [trial-access-expiry-sync.md](Trial-Access-Expiry-Sync).
     - Publish public-safe outcomes after the private trial access expiry
       workflow.
 
@@ -307,7 +307,7 @@ or provisioning secrets.
       without exposing customer records or license-service internals.
 
 20. Public docs/wiki sync. Delivered with
-    [trial-expired-followup-sync.md](trial-expired-followup-sync.md).
+    [trial-expired-followup-sync.md](Trial-Expired-Followup-Sync).
     - Publish public-safe outcomes after the private expired-trial follow-up
       automation workflow.
 
@@ -318,7 +318,7 @@ or provisioning secrets.
       support, entitlement, and onboarding readiness references.
 
 22. Public docs/wiki sync. Delivered with
-    [trial-conversion-readiness-sync.md](trial-conversion-readiness-sync.md).
+    [trial-conversion-readiness-sync.md](Trial-Conversion-Readiness-Sync).
     - Publish public-safe outcomes after the private trial conversion readiness
       workflow.
 
@@ -329,7 +329,7 @@ or provisioning secrets.
       customer-success, sales, support, billing, and provisioning readiness.
 
 24. Public docs/wiki sync. Delivered with
-    [trial-conversion-activation-handoff-sync.md](trial-conversion-activation-handoff-sync.md).
+    [trial-conversion-activation-handoff-sync.md](Trial-Conversion-Activation-Handoff-Sync).
     - Publish public-safe outcomes after the private conversion activation and
       production handoff workflow.
 
@@ -343,7 +343,7 @@ or provisioning secrets.
       production provisioning secrets.
 
 26. Public docs/wiki sync. Delivered with
-    [trial-conversion-closeout-revenue-sync.md](trial-conversion-closeout-revenue-sync.md).
+    [trial-conversion-closeout-revenue-sync.md](Trial-Conversion-Closeout-Revenue-Sync).
     - Publish public-safe outcomes after the private conversion closeout and
       revenue handoff rollup workflow.
 
@@ -356,7 +356,7 @@ or provisioning secrets.
       internals, or production provisioning secrets.
 
 28. Public docs/wiki sync. Delivered with
-    [trial-conversion-executive-renewal-sync.md](trial-conversion-executive-renewal-sync.md).
+    [trial-conversion-executive-renewal-sync.md](Trial-Conversion-Executive-Renewal-Sync).
     - Publish public-safe outcomes after the private conversion executive
       summary and renewal action workflow.
 
@@ -370,7 +370,7 @@ or provisioning secrets.
       secrets.
 
 30. Public docs/wiki sync. Delivered with
-    [trial-conversion-customer-followthrough-sync.md](trial-conversion-customer-followthrough-sync.md).
+    [trial-conversion-customer-followthrough-sync.md](Trial-Conversion-Customer-Followthrough-Sync).
     - Publish public-safe outcomes after the private conversion customer
       follow-through workflow.
 
@@ -383,7 +383,7 @@ or provisioning secrets.
       internals, or production provisioning secrets.
 
 32. Public docs/wiki sync. Delivered with
-    [trial-conversion-renewal-outcome-rollup-sync.md](trial-conversion-renewal-outcome-rollup-sync.md).
+    [trial-conversion-renewal-outcome-rollup-sync.md](Trial-Conversion-Renewal-Outcome-Rollup-Sync).
     - Publish public-safe outcomes after the private conversion renewal outcome
       rollup workflow.
 
@@ -396,7 +396,7 @@ or provisioning secrets.
       license-service internals, or production provisioning secrets.
 
 34. Public docs/wiki sync. Delivered with
-    [trial-final-commercial-renewal-closeout-sync.md](trial-final-commercial-renewal-closeout-sync.md).
+    [trial-final-commercial-renewal-closeout-sync.md](Trial-Final-Commercial-Renewal-Closeout-Sync).
     - Publish public-safe outcomes after the private final commercial renewal
       closeout package workflow.
 
@@ -409,7 +409,7 @@ or provisioning secrets.
       license-service internals, or production provisioning secrets.
 
 36. Public docs/wiki sync. Delivered with
-    [trial-commercialization-closure-readiness-sync.md](trial-commercialization-closure-readiness-sync.md).
+    [trial-commercialization-closure-readiness-sync.md](Trial-Commercialization-Closure-Readiness-Sync).
     - Publish public-safe outcomes after the private commercialization closure
       readiness summary workflow.
 
@@ -422,7 +422,7 @@ or provisioning secrets.
       production provisioning secrets.
 
 38. Public docs/wiki sync. Delivered with
-    [trial-commercialization-closure-release-acceptance-sync.md](trial-commercialization-closure-release-acceptance-sync.md).
+    [trial-commercialization-closure-release-acceptance-sync.md](Trial-Commercialization-Closure-Release-Acceptance-Sync).
     - Publish public-safe outcomes after the private commercialization closure
       release acceptance workflow.
 
@@ -435,7 +435,7 @@ or provisioning secrets.
       license-service internals, or production provisioning secrets.
 
 40. Public docs/wiki sync. Delivered with
-    [trial-commercialization-closure-final-closeout-sync.md](trial-commercialization-closure-final-closeout-sync.md).
+    [trial-commercialization-closure-final-closeout-sync.md](Trial-Commercialization-Closure-Final-Closeout-Sync).
     - Publish public-safe outcomes after the private commercialization closure
       final closeout workflow.
 
@@ -448,7 +448,7 @@ or provisioning secrets.
       production provisioning secrets.
 
 42. Public docs/wiki sync. Delivered with
-    [trial-commercial-launch-readiness-handoff-sync.md](trial-commercial-launch-readiness-handoff-sync.md).
+    [trial-commercial-launch-readiness-handoff-sync.md](Trial-Commercial-Launch-Readiness-Handoff-Sync).
     - Publish public-safe outcomes after the private commercial
       launch-readiness handoff workflow.
 
@@ -461,7 +461,7 @@ or provisioning secrets.
       secrets.
 
 44. Public docs/wiki sync. Delivered with
-    [trial-commercial-launch-readiness-final-approval-sync.md](trial-commercial-launch-readiness-final-approval-sync.md).
+    [trial-commercial-launch-readiness-final-approval-sync.md](Trial-Commercial-Launch-Readiness-Final-Approval-Sync).
     - Publish public-safe outcomes after the private commercial
       launch-readiness final approval workflow.
 
@@ -474,7 +474,7 @@ or provisioning secrets.
       license-service internals, or production provisioning secrets.
 
 46. Public docs/wiki sync. Delivered with
-    [trial-commercial-launch-readiness-operating-transition-sync.md](trial-commercial-launch-readiness-operating-transition-sync.md).
+    [trial-commercial-launch-readiness-operating-transition-sync.md](Trial-Commercial-Launch-Readiness-Operating-Transition-Sync).
     - Publish public-safe outcomes after the private commercial
       launch-readiness operating transition workflow.
 
@@ -487,7 +487,7 @@ or provisioning secrets.
       provisioning secrets.
 
 48. Public docs/wiki sync. Delivered with
-    [trial-commercial-launch-readiness-operating-closeout-sync.md](trial-commercial-launch-readiness-operating-closeout-sync.md).
+    [trial-commercial-launch-readiness-operating-closeout-sync.md](Trial-Commercial-Launch-Readiness-Operating-Closeout-Sync).
     - Publish public-safe outcomes after the private commercial
       launch-readiness operating closeout workflow.
 
@@ -501,7 +501,7 @@ or provisioning secrets.
       production provisioning secrets.
 
 50. Public docs/wiki sync. Delivered with
-    [trial-commercial-launch-readiness-executive-review-sync.md](trial-commercial-launch-readiness-executive-review-sync.md).
+    [trial-commercial-launch-readiness-executive-review-sync.md](Trial-Commercial-Launch-Readiness-Executive-Review-Sync).
     - Publish public-safe outcomes after the private commercial
       launch-readiness executive review workflow.
 
@@ -515,7 +515,7 @@ or provisioning secrets.
       license-service internals, or production provisioning secrets.
 
 52. Public docs/wiki sync. Delivered with
-    [trial-commercial-launch-readiness-final-archive-sync.md](trial-commercial-launch-readiness-final-archive-sync.md).
+    [trial-commercial-launch-readiness-final-archive-sync.md](Trial-Commercial-Launch-Readiness-Final-Archive-Sync).
     - Publish public-safe outcomes after the private commercial
       launch-readiness final archive workflow.
 
@@ -528,7 +528,7 @@ or provisioning secrets.
       production provisioning secrets.
 
 54. Public docs/wiki sync. Delivered with
-    [trial-production-observability-support-readiness-sync.md](trial-production-observability-support-readiness-sync.md).
+    [trial-production-observability-support-readiness-sync.md](Trial-Production-Observability-Support-Readiness-Sync).
     - Publish public-safe outcomes after the private production observability
       and support runbook readiness workflow.
 
@@ -541,7 +541,7 @@ or provisioning secrets.
       secrets, license-service internals, or production provisioning secrets.
 
 56. Public docs/wiki sync. Delivered with
-    [trial-final-release-hardening-packaging-readiness-sync.md](trial-final-release-hardening-packaging-readiness-sync.md).
+    [trial-final-release-hardening-packaging-readiness-sync.md](Trial-Final-Release-Hardening-Packaging-Readiness-Sync).
     - Publish public-safe outcomes after the private final release hardening
       and packaging readiness workflow.
 
@@ -556,7 +556,7 @@ or provisioning secrets.
       provisioning secrets.
 
 58. Public docs/wiki sync. Delivered with
-    [trial-commercialization-closeout-release-market-approval-sync.md](trial-commercialization-closeout-release-market-approval-sync.md).
+    [trial-commercialization-closeout-release-market-approval-sync.md](Trial-Commercialization-Closeout-Release-Market-Approval-Sync).
     - Publish public-safe outcomes after the private commercialization
       closeout and release-to-market approval workflow.
 
@@ -570,7 +570,7 @@ or provisioning secrets.
       signing internals, or production provisioning secrets.
 
 60. Public docs/wiki sync. Delivered with
-    [trial-post-launch-operating-handoff-sync.md](trial-post-launch-operating-handoff-sync.md).
+    [trial-post-launch-operating-handoff-sync.md](Trial-Post-Launch-Operating-Handoff-Sync).
     - Publish public-safe outcomes after the private post-launch operating
       handoff workflow.
 
@@ -584,7 +584,7 @@ or provisioning secrets.
       or production provisioning secrets.
 
 62. Public docs/wiki sync. Delivered with
-    [trial-release-retrospective-roadmap-intake-sync.md](trial-release-retrospective-roadmap-intake-sync.md).
+    [trial-release-retrospective-roadmap-intake-sync.md](Trial-Release-Retrospective-Roadmap-Intake-Sync).
     - Publish public-safe outcomes after the private release retrospective and
       roadmap intake workflow.
 
@@ -598,7 +598,7 @@ or provisioning secrets.
       artifact signing internals, or production provisioning secrets.
 
 64. Public docs/wiki sync. Delivered with
-    [Trial-Final-Launch-Retrospective-Closeout-Sync.md](Trial-Final-Launch-Retrospective-Closeout-Sync.md).
+    [Trial-Final-Launch-Retrospective-Closeout-Sync.md](Trial-Final-Launch-Retrospective-Closeout-Sync).
     - Publish public-safe outcomes after the private final launch
       retrospective closeout workflow.
 

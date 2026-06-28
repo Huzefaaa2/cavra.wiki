@@ -7,9 +7,9 @@
 
 | Start | Build | Operate | Assure |
 | --- | --- | --- | --- |
-| [Quick Start](Home.md#five-minute-quick-start) | [CLI](Textbook-08-CAVRA-CLI-Command-Reference.md) | [Enterprise Guide](Textbook-07-Enterprise-Edition-User-Guide.md) | [AISPM](Textbook-10-AISPM-Guide.md) |
-| [Reader Paths](Textbook-00-Foreword-Preface-And-Reader-Paths.md) | [Policy Syntax](Textbook-15-Policy-Language-Reference.md) | [Deployments](Textbook-12-Operations-Integrations-And-Deployment-Patterns.md) | [Evidence](Evidence-Hub-and-Attestation.md) |
-| [Community](Textbook-06-Community-Edition-User-Guide.md) | [GUI](Textbook-09-CAVRA-GUI-And-Sandbox-Guide.md) | [Troubleshooting](Textbook-16-Troubleshooting-And-FAQ.md) | [Conclusion](Textbook-17-The-Runtime-Authority-Revolution.md) |
+| [Quick Start](Home#five-minute-quick-start) | [CLI](Textbook-08-CAVRA-CLI-Command-Reference) | [Enterprise Guide](Textbook-07-Enterprise-Edition-User-Guide) | [AISPM](Textbook-10-AISPM-Guide) |
+| [Reader Paths](Textbook-00-Foreword-Preface-And-Reader-Paths) | [Policy Syntax](Textbook-15-Policy-Language-Reference) | [Deployments](Textbook-12-Operations-Integrations-And-Deployment-Patterns) | [Evidence](Evidence-Hub-and-Attestation) |
+| [Community](Textbook-06-Community-Edition-User-Guide) | [GUI](Textbook-09-CAVRA-GUI-And-Sandbox-Guide) | [Troubleshooting](Textbook-16-Troubleshooting-And-FAQ) | [Conclusion](Textbook-17-The-Runtime-Authority-Revolution) |
 
 <div align="center">
   <sub>

@@ -75,7 +75,7 @@ account, finance, billing, license, or provisioning implementation details.
 
 Private trial commercialization closure readiness summary evidence is now
 documented in
-[Trial-Commercialization-Closure-Readiness-Sync.md](Trial-Commercialization-Closure-Readiness-Sync.md).
+[Trial-Commercialization-Closure-Readiness-Sync.md](Trial-Commercialization-Closure-Readiness-Sync).
 Next, add private commercialization closure release acceptance evidence so
 closure readiness summaries can be accepted by release governance, product
 leadership, support, customer-success, and commercial owners without exposing

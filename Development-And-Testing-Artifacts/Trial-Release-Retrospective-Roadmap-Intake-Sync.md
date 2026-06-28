@@ -82,7 +82,7 @@ artifact-signing, or provisioning implementation details.
 
 Private final launch retrospective closeout evidence is now delivered in
 `cavra-enterprise` PR #111, with the public-safe sync documented in
-[Trial-Final-Launch-Retrospective-Closeout-Sync.md](Trial-Final-Launch-Retrospective-Closeout-Sync.md).
+[Trial-Final-Launch-Retrospective-Closeout-Sync.md](Trial-Final-Launch-Retrospective-Closeout-Sync).
 
 Roadmap status audit and next-batch planning are now documented in
-[Roadmap-Status-Audit-And-Next-Batch.md](Roadmap-Status-Audit-And-Next-Batch.md).
+[Roadmap-Status-Audit-And-Next-Batch.md](Roadmap-Status-Audit-And-Next-Batch).

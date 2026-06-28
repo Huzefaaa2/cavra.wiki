@@ -172,7 +172,7 @@ evidence sink reference labels, retry policy reference labels, worker owner,
 handoff status, blockers, and private-service boundary text.
 
 The model is documented in
-[docs/architecture/saas-operating-automation-worker-handoff.md](saas-operating-automation-worker-handoff.md).
+[docs/architecture/saas-operating-automation-worker-handoff.md](SaaS-Operating-Automation-Worker-Handoff).
 It does not execute private workers, register schedules, call connectors,
 inspect customer systems, or include private implementation details.
 
