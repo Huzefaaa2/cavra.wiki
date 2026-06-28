@@ -18,6 +18,7 @@
 - [AISPM CSO Report Center](AISPM-CSO-Report-Center)
 - [AISPM Enterprise Live Ingestion](AISPM-Enterprise-Live-Ingestion)
 - [Azure Community SaaS Deployment](Azure-Community-SaaS-Deployment)
+- [Azure Trial And Enterprise Deployment](Azure-Trial-And-Enterprise-Deployment)
 
 ## Appendix B: Command Families
 
