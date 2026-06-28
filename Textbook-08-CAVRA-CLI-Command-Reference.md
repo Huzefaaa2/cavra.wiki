@@ -4,7 +4,7 @@ The `cavra` CLI is the main command surface for local users, automation, CI/CD, 
 
 ![CAVRA command map](assets/textbook/cavra-command-map.svg)
 
-For the complete generated command list, see [CLI](CLI). This chapter groups the commands by job-to-be-done.
+For the complete generated command list, see [CLI](CLI.md). This chapter groups the commands by job-to-be-done.
 
 ## Core Commands
 
@@ -172,7 +172,7 @@ Operations commands support persistence, backup, restore, and retention planning
 
 ## Runtime And Release Commands
 
-Runtime and release commands cover Go backend operations, rollback rehearsals, endpoint rollout, package verification, channel promotion, endpoint reconciliation, remediation, SLA reporting, and connector delivery. These commands are advanced and should be used with the detailed [CLI](CLI), [Go Backend Deployment Readiness](Go-Backend-Deployment-Readiness), and [Release Security Advisories](Release-Security-Advisories) pages.
+Runtime and release commands cover Go backend operations, rollback rehearsals, endpoint rollout, package verification, channel promotion, endpoint reconciliation, remediation, SLA reporting, and connector delivery. These commands are advanced and should be used with the detailed [CLI](CLI.md), [Go Backend Deployment Readiness](Go-Backend-Deployment-Readiness.md), and [Release Security Advisories](Release-Security-Advisories.md) pages.
 
 ## Demo And Setup Commands
 
@@ -191,3 +191,13 @@ cavra policy explain execute_command "terraform apply -auto-approve"
 cavra evidence bundle --output .cavra/evidence/latest --private-key .cavra/keys/evidence-ed25519-private.pem --key-id local-evidence-key
 cavra evidence verify .cavra/evidence/latest
 ```
+
+## Check Your Understanding
+
+1. Which command explains a policy decision before you change the policy?
+2. Which command family proves evidence after an action is evaluated?
+3. Why should CLI examples be run against the same policy pack used in CI/CD?
+
+## What's Next
+
+Read [CAVRA GUI And Sandbox Guide](Textbook-09-CAVRA-GUI-And-Sandbox-Guide.md) to see the same runtime story in the visual product surface.
