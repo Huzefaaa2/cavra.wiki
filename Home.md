@@ -111,6 +111,7 @@ close out the trial without leaving stale package or license access behind.
 - [AISPM Trial Revocation, Expiry, And Closeout](AISPM-Trial-Revocation-Expiry-And-Closeout)
 - [Enterprise Trial Availability](Enterprise-Trial-Availability)
 - [Enterprise Trial Self-Service Access](Enterprise-Trial-Self-Service-Access)
+- [Azure Community SaaS Deployment](Azure-Community-SaaS-Deployment)
 
 ## Development And Testing Archive
 
