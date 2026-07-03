@@ -35,3 +35,4 @@
 - [API](API)
 - [CAVRA Trial Field Guide](CAVRA-Trial-Field-Guide)
 - [AISPM Enterprise Live Ingestion](AISPM-Enterprise-Live-Ingestion)
+- [Enterprise HA/DR Readiness](Enterprise-HA-DR-Readiness)
