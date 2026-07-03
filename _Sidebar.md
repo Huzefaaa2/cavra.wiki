@@ -24,11 +24,13 @@
 16. [Policy Language Reference](Textbook-15-Policy-Language-Reference)
 17. [Troubleshooting Playbook](Textbook-16-Troubleshooting-And-FAQ)
 18. [Technology Stack](Textbook-18-CAVRA-Technology-Stack)
-19. [Conclusion](Textbook-17-The-Runtime-Authority-Revolution)
+19. [Unified Enterprise Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap)
+20. [Conclusion](Textbook-17-The-Runtime-Authority-Revolution)
 
 ## Practical Paths
 
 - [Development And Testing Archive](Development-And-Testing-Artifacts)
+- [Unified Enterprise Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap)
 - [CLI](CLI)
 - [API](API)
 - [CAVRA Trial Field Guide](CAVRA-Trial-Field-Guide)
