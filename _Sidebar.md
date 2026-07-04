@@ -41,3 +41,4 @@
 - [Enterprise Immutable Audit Log](Enterprise-Immutable-Append-Only-Audit-Log)
 - [Enterprise Compliance Mapping Packs](Enterprise-Compliance-Mapping-Packs)
 - [Enterprise Reporting Exports](Enterprise-Reporting-Exports)
+- [Connector SDK And Certification](Connector-SDK-And-Certification)
