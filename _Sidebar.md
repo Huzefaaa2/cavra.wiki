@@ -37,3 +37,4 @@
 - [AISPM Enterprise Live Ingestion](AISPM-Enterprise-Live-Ingestion)
 - [Enterprise HA/DR Readiness](Enterprise-HA-DR-Readiness)
 - [Enterprise HA/DR Azure Map](Enterprise-HA-DR-Azure-Evidence-Map)
+- [Enterprise KMS/HSM Evidence Custody](Enterprise-KMS-HSM-Evidence-Custody)
