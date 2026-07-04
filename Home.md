@@ -10,8 +10,6 @@ Start here if you are new to CAVRA. The introduction video explains the core ide
 
 https://github.com/user-attachments/assets/c69dd45a-fb2c-4181-89d6-7cc014531b83
 
-If the embedded GitHub player does not load in your browser, use the hosted backup: [Watch the CAVRA introduction video on InVideo](https://ai.invideo.io/watch/cq7iExDcHvs).
-
 ## Product Website
 
 The primary commercial product front door is [cavra.mind-ops.cloud](https://cavra.mind-ops.cloud/). Use it for the buyer and evaluator journey across CAVRA Managed, CAVRA Enterprise Subscription, Trial Access, AISPM, trust, resources, and product contact paths.
