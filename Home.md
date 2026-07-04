@@ -4,6 +4,12 @@ Welcome to the CAVRA Wiki. This wiki now opens as a technical textbook for CAVRA
 
 CAVRA exists for a simple reason: AI agents should not receive unchecked authority over code, cloud, data, identity, CI/CD, MCP tools, and production workflows. CAVRA gives organizations a runtime authority layer that evaluates agent actions before they happen, records evidence after they happen, and turns that evidence into AI Security Posture Management, or AISPM. The current product roadmap also extends the same control planes to model registries, AI artifacts, scanner metadata, supply-chain checks, and compliance evidence.
 
+## Product Website
+
+The primary commercial product front door is [cavra.mind-ops.cloud](https://cavra.mind-ops.cloud/). Use it for the buyer and evaluator journey across CAVRA Managed, CAVRA Enterprise Subscription, Trial Access, AISPM, trust, resources, and product contact paths.
+
+The GitHub Pages site at [huzefaaa2.github.io/cavra](https://huzefaaa2.github.io/cavra/) remains the public interactive sandbox and documentation bridge.
+
 ## Current Product Model
 
 CAVRA is now organized around a Community-first model:
@@ -15,11 +21,11 @@ CAVRA is now organized around a Community-first model:
 
 Start with [Product Model](Product-Model.md), [Community Self-Hosted Guide](Community-Self-Hosted-Guide.md), [CAVRA Managed Guide](CAVRA-Managed-Guide.md), [Enterprise Subscription Guide](Enterprise-Subscription-Guide.md), and [Trial Access Guide](Trial-Access-Guide.md).
 
-The active enhancement tracker is [CAVRA Unified Enterprise Enhancement Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap). It records the numbered plan for identity, multi-tenancy, KMS/HSM signing, immutable audit, compliance packs, connector SDKs, zero-trust scanner agents, model/artifact governance, policy lifecycle tooling, event-driven monitoring, and scale validation.
+The active enhancement tracker is [CAVRA Unified Enterprise Enhancement Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap.md). It records the numbered plan for identity, multi-tenancy, KMS/HSM signing, immutable audit, compliance packs, connector SDKs, zero-trust scanner agents, model/artifact governance, policy lifecycle tooling, event-driven monitoring, and scale validation.
 
-New Enterprise contract references: [Zero-Trust Scanner Agent](Zero-Trust-Scanner-Agent) and [OPA/Rego Policy Path](OPA-Rego-Policy-Path).
+New Enterprise contract references: [Zero-Trust Scanner Agent](Zero-Trust-Scanner-Agent.md), [OPA/Rego Policy Path](OPA-Rego-Policy-Path.md), and [Policy Lifecycle Tooling](Policy-Lifecycle-Tooling.md).
 
-For Phase 2 implementation, use [Enterprise Identity And Access Control](Enterprise-Identity-And-Access-Control), [Enterprise Live Identity Validation](Enterprise-Live-Identity-Validation), and [Tenant Workspace Persistence](Tenant-Workspace-Persistence).
+For Phase 2 implementation, use [Enterprise Identity And Access Control](Enterprise-Identity-And-Access-Control.md), [Enterprise Live Identity Validation](Enterprise-Live-Identity-Validation.md), and [Tenant Workspace Persistence](Tenant-Workspace-Persistence.md).
 
 ![CAVRA runtime authority map](assets/textbook/cavra-runtime-authority-map.svg)
 
@@ -116,13 +122,15 @@ close out the trial without leaving stale package or license access behind.
 ## Primary Product References
 
 - [CAVRA Product Website](https://cavra.mind-ops.cloud/)
-- [CAVRA Unified Enterprise Enhancement Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap)
+- [CAVRA Unified Enterprise Enhancement Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap.md)
 - [CAVRA API Versioning And OpenAPI Contract](https://github.com/Huzefaaa2/cavra/blob/main/docs/api-versioning-and-openapi.md)
-- [CAVRA Enterprise Identity And Access Control](Enterprise-Identity-And-Access-Control)
+- [CAVRA Enterprise Identity And Access Control](Enterprise-Identity-And-Access-Control.md)
 - [CAVRA CISO And Enterprise Trust Pack](https://github.com/Huzefaaa2/cavra/blob/main/docs/trust/ciso-enterprise-trust-pack.md)
 - [CAVRA Maintainer Governance](https://github.com/Huzefaaa2/cavra/blob/main/docs/governance/maintainer-governance.md)
 - [CAVRA RFC Process](https://github.com/Huzefaaa2/cavra/blob/main/docs/governance/rfc-process.md)
 - [CAVRA Release Trust Checklist](https://github.com/Huzefaaa2/cavra/blob/main/docs/release-trust-checklist.md)
+- [CAVRA Commercial Site Hosting](https://github.com/Huzefaaa2/cavra/blob/main/docs/product/cavra-commercial-site-hosting.md)
+- [CAVRA Product Introduction Video Script](https://github.com/Huzefaaa2/cavra/blob/main/docs/product/cavra-product-introduction-video-script.md)
 - [CLI](CLI.md)
 - [API](API.md)
 - [Diagrams](Diagrams.md)
@@ -136,6 +144,7 @@ close out the trial without leaving stale package or license access behind.
 - [Approval Workflows](Approval-Workflows.md)
 - [Evidence Hub And Attestation](Evidence-Hub-and-Attestation.md)
 - [Policy Engine Hardening](Policy-Engine-Hardening.md)
+- [Policy Lifecycle Tooling](Policy-Lifecycle-Tooling.md)
 - [AISPM Dashboard Roadmap](AISPM-Dashboard-Roadmap.md)
 - [AI Security Posture Dashboard Contract](AI-Security-Posture-Dashboard-Contract.md)
 - [AISPM CSO Report Center](AISPM-CSO-Report-Center.md)
