@@ -8,9 +8,9 @@ CAVRA exists for a simple reason: AI agents should not receive unchecked authori
 
 Start here if you are new to CAVRA. The introduction video explains the core idea: before an AI agent reads, writes, executes, changes infrastructure, or calls tools, CAVRA checks authority, records evidence, and turns runtime activity into AI Security Posture Management.
 
-[![Watch the CAVRA introduction video](assets/textbook/dynamic-runtime-authority-loop.svg)](https://ai.invideo.io/watch/cq7iExDcHvs)
-
 [Watch the CAVRA introduction video on InVideo](https://ai.invideo.io/watch/cq7iExDcHvs)
+
+[![Watch the CAVRA introduction video](assets/textbook/dynamic-runtime-authority-loop.svg)](https://ai.invideo.io/watch/cq7iExDcHvs)
 
 ## Product Website
 
