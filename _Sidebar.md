@@ -38,3 +38,4 @@
 - [Enterprise HA/DR Readiness](Enterprise-HA-DR-Readiness)
 - [Enterprise HA/DR Azure Map](Enterprise-HA-DR-Azure-Evidence-Map)
 - [Enterprise KMS/HSM Evidence Custody](Enterprise-KMS-HSM-Evidence-Custody)
+- [Enterprise Immutable Audit Log](Enterprise-Immutable-Append-Only-Audit-Log)
