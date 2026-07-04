@@ -42,3 +42,4 @@
 - [Enterprise Compliance Mapping Packs](Enterprise-Compliance-Mapping-Packs)
 - [Enterprise Reporting Exports](Enterprise-Reporting-Exports)
 - [Connector SDK And Certification](Connector-SDK-And-Certification)
+- [Priority Certified Connectors](Priority-Certified-Connectors)
