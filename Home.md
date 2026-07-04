@@ -17,6 +17,8 @@ Start with [Product Model](Product-Model.md), [Community Self-Hosted Guide](Comm
 
 The active enhancement tracker is [CAVRA Unified Enterprise Enhancement Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap). It records the numbered plan for identity, multi-tenancy, KMS/HSM signing, immutable audit, compliance packs, connector SDKs, zero-trust scanner agents, model/artifact governance, policy lifecycle tooling, event-driven monitoring, and scale validation.
 
+New Enterprise contract reference: [Zero-Trust Scanner Agent](Zero-Trust-Scanner-Agent).
+
 For Phase 2 implementation, use [Enterprise Identity And Access Control](Enterprise-Identity-And-Access-Control), [Enterprise Live Identity Validation](Enterprise-Live-Identity-Validation), and [Tenant Workspace Persistence](Tenant-Workspace-Persistence).
 
 ![CAVRA runtime authority map](assets/textbook/cavra-runtime-authority-map.svg)
