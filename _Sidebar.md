@@ -36,6 +36,7 @@
 - [Managed Enterprise Stabilization Report](Managed-Enterprise-Stabilization-Report)
 - [Managed Enterprise Steady-State Handoff](Managed-Enterprise-Steady-State-Handoff)
 - [Managed Enterprise Operating Release Index](Managed-Enterprise-Operating-Release-Index)
+- [Managed Enterprise Operating Announcement](Managed-Enterprise-Operating-Announcement)
 - [Unified Enterprise Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap)
 - [CLI](CLI)
 - [API](API)
