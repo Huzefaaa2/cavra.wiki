@@ -35,6 +35,7 @@
 - [Managed Enterprise Cutover Runbook](Managed-Enterprise-Cutover-Runbook)
 - [Managed Enterprise Stabilization Report](Managed-Enterprise-Stabilization-Report)
 - [Managed Enterprise Steady-State Handoff](Managed-Enterprise-Steady-State-Handoff)
+- [Managed Enterprise Operating Release Index](Managed-Enterprise-Operating-Release-Index)
 - [Unified Enterprise Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap)
 - [CLI](CLI)
 - [API](API)
