@@ -31,6 +31,7 @@
 
 - [Development And Testing Archive](Development-And-Testing-Artifacts)
 - [Unified Enterprise Status Report](CAVRA-Unified-Enterprise-Status-Report)
+- [Managed Enterprise Live Validation](Managed-Enterprise-Live-Validation-Plan)
 - [Unified Enterprise Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap)
 - [CLI](CLI)
 - [API](API)
