@@ -30,6 +30,7 @@
 ## Practical Paths
 
 - [Development And Testing Archive](Development-And-Testing-Artifacts)
+- [Unified Enterprise Status Report](CAVRA-Unified-Enterprise-Status-Report)
 - [Unified Enterprise Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap)
 - [CLI](CLI)
 - [API](API)
