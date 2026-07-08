@@ -33,6 +33,7 @@
 - [Unified Enterprise Status Report](CAVRA-Unified-Enterprise-Status-Report)
 - [Managed Enterprise Live Validation](Managed-Enterprise-Live-Validation-Plan)
 - [Managed Enterprise Cutover Runbook](Managed-Enterprise-Cutover-Runbook)
+- [Managed Enterprise Stabilization Report](Managed-Enterprise-Stabilization-Report)
 - [Unified Enterprise Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap)
 - [CLI](CLI)
 - [API](API)
