@@ -27,11 +27,13 @@ Run the [Roadmap Intake Gate](roadmap-intake-gate.md) before adding any future r
 
 If the intake gate returns `new_product_roadmap_candidate`, run the [Roadmap Candidate Charter](roadmap-candidate-charter.md) before opening a future phase. The charter proves scope, ownership, acceptance criteria, docs/test/release plans, public-contract boundaries, and redaction controls.
 
-If the charter passes, run the [Roadmap Future Phase Opening Gate](Roadmap-Future-Phase-Opening-Gate) before creating a future phase or row set. The gate proves phase owner, product owner, architecture owner, milestones, dependencies, exit criteria, test/docs/release/security controls, rollback planning, and the R7.61 boundary reference. It still does not add `R7.62`.
+If the charter passes, run the [Roadmap Future Phase Opening Gate](Roadmap-Future-Phase-Opening-Gate.md) before creating a future phase or row set. The gate proves phase owner, product owner, architecture owner, milestones, dependencies, exit criteria, test/docs/release/security controls, rollback planning, and the R7.61 boundary reference. It still does not add `R7.62`.
 
-If the opening gate passes, run the [Roadmap Future Phase Registry](Roadmap-Future-Phase-Registry) to record the approved future phase with sanitized ownership, backlog, release gate, status report, public-contract boundary, and exit-criteria refs. The registry is a future-phase ledger, not a continuation of R7.
+If the opening gate passes, run the [Roadmap Future Phase Registry](Roadmap-Future-Phase-Registry.md) to record the approved future phase with sanitized ownership, backlog, release gate, status report, public-contract boundary, and exit-criteria refs. The registry is a future-phase ledger, not a continuation of R7.
 
-After the registry passes, run the [Roadmap Future Work Governance Index](Roadmap-Future-Work-Governance-Index) as the one-pass closeout for intake, charter, opening, and registry results. The index closes the future-work governance chain without reopening R7.
+After the registry passes, run the [Roadmap Future Work Governance Index](Roadmap-Future-Work-Governance-Index.md) as the one-pass closeout for intake, charter, opening, and registry results. The index closes the future-work governance chain without reopening R7.
+
+For executive status or future-phase planning, run the [Roadmap Governance Quickcheck](Roadmap-Governance-Quickcheck.md). It validates the R7.61 completion boundary and the future-work governance index together without adding another roadmap row.
 
 ## What Continues After Closeout
 
@@ -56,6 +58,8 @@ Use `python3 scripts/validate_roadmap_future_phase_opening_gate.py --require-liv
 Use `python3 scripts/validate_roadmap_future_phase_registry.py --require-live` or `cavra release roadmap-future-phase-registry --require-live` only after the future phase opening gate passes.
 
 Use `python3 scripts/validate_roadmap_future_work_governance_index.py --require-live` or `cavra release roadmap-future-work-governance-index --require-live` as the final one-pass governance check for future product work.
+
+Use `python3 scripts/validate_roadmap_governance_quickcheck.py --repo-root . --require-live` or `cavra release roadmap-governance-quickcheck --repo-root . --require-live` as the operator shortcut for proving the roadmap boundary and future-work governance chain together.
 
 ## Roadmap Boundary
 

@@ -45,6 +45,7 @@
 - [Roadmap Future Phase Opening Gate](Roadmap-Future-Phase-Opening-Gate)
 - [Roadmap Future Phase Registry](Roadmap-Future-Phase-Registry)
 - [Roadmap Future Work Governance Index](Roadmap-Future-Work-Governance-Index)
+- [Roadmap Governance Quickcheck](Roadmap-Governance-Quickcheck)
 - [Unified Enterprise Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap)
 - [CLI](CLI)
 - [API](API)
