@@ -42,6 +42,7 @@
 - [Managed Enterprise Certificate Publication Index](Managed-Enterprise-Certificate-Publication-Index)
 - [Roadmap Intake Gate](Roadmap-Intake-Gate)
 - [Roadmap Candidate Charter](Roadmap-Candidate-Charter)
+- [Roadmap Future Phase Opening Gate](Roadmap-Future-Phase-Opening-Gate)
 - [Unified Enterprise Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap)
 - [CLI](CLI)
 - [API](API)
