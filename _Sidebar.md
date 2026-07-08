@@ -39,6 +39,7 @@
 - [Managed Enterprise Operating Announcement](Managed-Enterprise-Operating-Announcement)
 - [Managed Enterprise Operating Chain](Managed-Enterprise-Operating-Chain)
 - [Managed Enterprise Operating Release Certificate](Managed-Enterprise-Operating-Certificate)
+- [Managed Enterprise Certificate Publication Index](Managed-Enterprise-Certificate-Publication-Index)
 - [Unified Enterprise Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap)
 - [CLI](CLI)
 - [API](API)
