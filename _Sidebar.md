@@ -41,6 +41,7 @@
 - [Managed Enterprise Operating Release Certificate](Managed-Enterprise-Operating-Certificate)
 - [Managed Enterprise Certificate Publication Index](Managed-Enterprise-Certificate-Publication-Index)
 - [Roadmap Intake Gate](Roadmap-Intake-Gate)
+- [Roadmap Candidate Charter](Roadmap-Candidate-Charter)
 - [Unified Enterprise Roadmap](CAVRA-Unified-Enterprise-Enhancement-Roadmap)
 - [CLI](CLI)
 - [API](API)
