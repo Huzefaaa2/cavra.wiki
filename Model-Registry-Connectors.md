@@ -4,7 +4,7 @@ Last updated: 2026-07-08
 
 CAVRA R4.3 adds model registry connectors that work by reference. They collect metadata, hashes, lineage, owner, risk tier, and evidence references without exporting raw model bytes, weights, training data, prompts, private features, or raw artifacts.
 
-R4.3 is public-repository complete. The closeout boundary is documented in [CAVRA Model Registry Connectors R4.3 Closeout](Model-Registry-Connectors-R4.3-Closeout.md). Customer registry credentials, private owner maps, registry sandbox transcripts, scanner deployment evidence, token rotation proof, and production registry run evidence remain deployment-specific evidence.
+R4.3 is public-repository complete. The closeout boundary is documented in [CAVRA Model Registry Connectors R4.3 Closeout](Model-Registry-Connectors-R4.3-Closeout). Customer registry credentials, private owner maps, registry sandbox transcripts, scanner deployment evidence, token rotation proof, and production registry run evidence remain deployment-specific evidence.
 
 ## Certified Provider Set
 

@@ -153,7 +153,7 @@ R2.3 is public-repository complete. The public code exposes and validates the HA
 
 Real cloud topology, runtime failover logs, restore transcripts, monitor alert histories, private network details, database identifiers, and customer residency evidence remain deployment-specific and belong in private Managed or Enterprise evidence rooms.
 
-See [Enterprise HA/DR R2.3 Closeout](Enterprise-HA-DR-R2.3-Closeout.md) for the completion boundary.
+See [Enterprise HA/DR R2.3 Closeout](Enterprise-HA-DR-R2.3-Closeout) for the completion boundary.
 
 Production deployment readiness requires a private live packet that returns:
 
@@ -180,4 +180,4 @@ The final AISPM production readiness gate should include the live HA/DR packet a
 
 ## Azure Evidence Map
 
-For Azure Managed or Enterprise Subscription deployments, use [CAVRA Enterprise HA/DR Azure Evidence Map](Enterprise-HA-DR-Azure-Evidence-Map.md) to translate Container Apps or AKS, Service Bus or Event Grid, Postgres, Blob immutable storage, Monitor/Application Insights, and Front Door/WAF evidence into the validator packet.
+For Azure Managed or Enterprise Subscription deployments, use [CAVRA Enterprise HA/DR Azure Evidence Map](Enterprise-HA-DR-Azure-Evidence-Map) to translate Container Apps or AKS, Service Bus or Event Grid, Postgres, Blob immutable storage, Monitor/Application Insights, and Front Door/WAF evidence into the validator packet.

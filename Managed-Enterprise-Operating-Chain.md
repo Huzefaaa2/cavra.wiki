@@ -2,7 +2,7 @@
 
 The Managed and Enterprise operating chain validator checks the full launch-to-operations sequence in one pass. It loads and validates the live validation plan, cutover runbook, stabilization report, steady-state handoff, operating release index, and operating announcement, then returns one final customer-safe readiness result.
 
-Use it after the [Managed And Enterprise Operating Announcement](managed-enterprise-operating-announcement.md) is complete.
+Use it after the [Managed And Enterprise Operating Announcement](Managed-Enterprise-Operating-Announcement) is complete.
 
 ## What It Proves
 

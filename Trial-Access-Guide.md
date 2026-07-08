@@ -6,7 +6,7 @@ Subscription capabilities. It is not a separate code edition.
 Start here:
 
 - [CAVRA Trial Portal](https://cavra-trial.mind-ops.cloud/)
-- [CAVRA Trial Field Guide](CAVRA-Trial-Field-Guide.md)
+- [CAVRA Trial Field Guide](CAVRA-Trial-Field-Guide)
 
 ## Trial Flow
 

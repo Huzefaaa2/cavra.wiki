@@ -1,6 +1,6 @@
 # CAVRA Roadmap Candidate Charter
 
-The roadmap candidate charter is the gate after the [Roadmap Intake Gate](roadmap-intake-gate.md). The intake gate decides whether a request is allowed to become product roadmap work by returning `new_product_roadmap_candidate`. The charter gate proves that an accepted product candidate has enough scope, ownership, acceptance criteria, evidence boundary, test planning, documentation planning, and release control to become a future phase or roadmap item.
+The roadmap candidate charter is the gate after the [Roadmap Intake Gate](Roadmap-Intake-Gate). The intake gate decides whether a request is allowed to become product roadmap work by returning `new_product_roadmap_candidate`. The charter gate proves that an accepted product candidate has enough scope, ownership, acceptance criteria, evidence boundary, test planning, documentation planning, and release control to become a future phase or roadmap item.
 
 This gate does not add `R7.62`. It protects the closed `R7.61` boundary by requiring a clean product charter before any future roadmap expansion.
 

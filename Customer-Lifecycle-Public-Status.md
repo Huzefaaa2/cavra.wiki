@@ -5,7 +5,7 @@ packet for Managed and Enterprise lifecycle closeout. It is derived from the
 customer lifecycle archive manifest and contains sanitized references, approved
 summary text, publication controls, and support handoff refs.
 
-It follows [Customer Lifecycle Archive Manifest](Customer-Lifecycle-Archive-Manifest.md).
+It follows [Customer Lifecycle Archive Manifest](Customer-Lifecycle-Archive-Manifest).
 
 ## Required Areas
 

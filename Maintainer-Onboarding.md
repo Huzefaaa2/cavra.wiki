@@ -2,7 +2,7 @@
 
 Last updated: 2026-07-07
 
-This playbook turns CAVRA maintainer onboarding into a repeatable, auditable process. It is the operating companion to [Maintainer Governance](maintainer-governance.md) and [RFC Process](rfc-process.md).
+This playbook turns CAVRA maintainer onboarding into a repeatable, auditable process. It is the operating companion to [Maintainer Governance](https://github.com/Huzefaaa2/cavra/blob/main/docs/governance/maintainer-governance.md) and [RFC Process](https://github.com/Huzefaaa2/cavra/blob/main/docs/governance/rfc-process.md).
 
 The repository can be marked ready for multi-maintainer governance when this playbook, CODEOWNERS, RFC rules, release cadence, PR review expectations, and Phase 1 governance tests are present. Assigning additional named maintainers remains a repository administration action.
 
@@ -86,4 +86,3 @@ R1.2 is complete when CAVRA has:
 - Phase 1 governance tests covering the public artifacts.
 
 Adding more named maintainers is an operating action that uses this process. It does not block the public roadmap item once the process and enforcement hooks are present.
-

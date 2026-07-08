@@ -2,7 +2,7 @@
 
 The Managed and Enterprise certificate publication index is the downstream publication-control artifact for a completed operating release certificate. It proves where the customer-safe certificate can be surfaced, which channel owners approved each target, which claims are safe to repeat, and how each publication target can be rolled back without exposing tenant, contract, credential, or raw operational material.
 
-Use it after the [Managed And Enterprise Operating Release Certificate](managed-enterprise-operating-certificate.md) is complete.
+Use it after the [Managed And Enterprise Operating Release Certificate](Managed-Enterprise-Operating-Certificate) is complete.
 
 ## What It Proves
 

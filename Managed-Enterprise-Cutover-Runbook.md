@@ -2,7 +2,7 @@
 
 The Managed and Enterprise cutover runbook turns the live validation plan into an executable production activation checklist. It is public-safe by design: it records sanitized references to private evidence, not tenant names, customer names, SMTP credentials, connector payloads, raw logs, prompts, or model data.
 
-Use it after the [Managed And Enterprise Live Validation Plan](managed-enterprise-live-validation-plan.md) is ready and before a Managed or Enterprise environment is activated for a customer.
+Use it after the [Managed And Enterprise Live Validation Plan](Managed-Enterprise-Live-Validation-Plan) is ready and before a Managed or Enterprise environment is activated for a customer.
 
 ## What It Proves
 

@@ -2,7 +2,7 @@
 
 CAVRA can validate signed OIDC bearer tokens and apply repository-scoped RBAC before approval, break-glass, and policy write-back actions. This release adds deployment references for Microsoft Entra ID and Okta.
 
-For the wider R2.1 Enterprise identity model, including SAML bridge, SCIM lifecycle, ABAC, model-owner roles, security-operator roles, and break-glass controls, see [Enterprise Identity And Access Control](Enterprise-Identity-And-Access-Control.md).
+For the wider R2.1 Enterprise identity model, including SAML bridge, SCIM lifecycle, ABAC, model-owner roles, security-operator roles, and break-glass controls, see [Enterprise Identity And Access Control](Enterprise-Identity-And-Access-Control).
 
 ## Reference Bundles
 

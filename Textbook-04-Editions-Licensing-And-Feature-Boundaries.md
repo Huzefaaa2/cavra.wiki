@@ -73,8 +73,8 @@ access, time-limited entitlement material, private package access where still
 needed, guided AISPM labs, expiry, revocation, audit evidence, and closeout.
 
 Trial is not a product edition. Trial users should use the
-[CAVRA Trial Field Guide](CAVRA-Trial-Field-Guide.md) and
-[Trial Access Guide](Trial-Access-Guide.md) to prove one complete use case.
+[CAVRA Trial Field Guide](CAVRA-Trial-Field-Guide) and
+[Trial Access Guide](Trial-Access-Guide) to prove one complete use case.
 
 ## Compatibility
 
@@ -102,5 +102,5 @@ CAVRA_PROVIDER_PROFILE=local|self_hosted|managed
 
 ## What's Next
 
-Read [Capability Configuration Guide](Capability-Configuration-Guide.md) to
+Read [Capability Configuration Guide](Capability-Configuration-Guide) to
 understand which providers must be configured for self-hosted production use.

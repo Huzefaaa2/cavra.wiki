@@ -23,17 +23,17 @@ R7.60 remains the final implemented recurring public-scorecard monitoring readin
 
 Future work should not add R7.62, R7.63, or more monitoring-cycle rows unless it introduces a genuinely new product capability, public contract, API, CLI command, validator family, deployment model, or buyer-facing trust surface.
 
-Run the [Roadmap Intake Gate](roadmap-intake-gate.md) before adding any future roadmap item. It classifies a request as live operations evidence, a new product roadmap candidate, or needing architect review.
+Run the [Roadmap Intake Gate](Roadmap-Intake-Gate) before adding any future roadmap item. It classifies a request as live operations evidence, a new product roadmap candidate, or needing architect review.
 
-If the intake gate returns `new_product_roadmap_candidate`, run the [Roadmap Candidate Charter](roadmap-candidate-charter.md) before opening a future phase. The charter proves scope, ownership, acceptance criteria, docs/test/release plans, public-contract boundaries, and redaction controls.
+If the intake gate returns `new_product_roadmap_candidate`, run the [Roadmap Candidate Charter](Roadmap-Candidate-Charter) before opening a future phase. The charter proves scope, ownership, acceptance criteria, docs/test/release plans, public-contract boundaries, and redaction controls.
 
-If the charter passes, run the [Roadmap Future Phase Opening Gate](Roadmap-Future-Phase-Opening-Gate.md) before creating a future phase or row set. The gate proves phase owner, product owner, architecture owner, milestones, dependencies, exit criteria, test/docs/release/security controls, rollback planning, and the R7.61 boundary reference. It still does not add `R7.62`.
+If the charter passes, run the [Roadmap Future Phase Opening Gate](Roadmap-Future-Phase-Opening-Gate) before creating a future phase or row set. The gate proves phase owner, product owner, architecture owner, milestones, dependencies, exit criteria, test/docs/release/security controls, rollback planning, and the R7.61 boundary reference. It still does not add `R7.62`.
 
-If the opening gate passes, run the [Roadmap Future Phase Registry](Roadmap-Future-Phase-Registry.md) to record the approved future phase with sanitized ownership, backlog, release gate, status report, public-contract boundary, and exit-criteria refs. The registry is a future-phase ledger, not a continuation of R7.
+If the opening gate passes, run the [Roadmap Future Phase Registry](Roadmap-Future-Phase-Registry) to record the approved future phase with sanitized ownership, backlog, release gate, status report, public-contract boundary, and exit-criteria refs. The registry is a future-phase ledger, not a continuation of R7.
 
-After the registry passes, run the [Roadmap Future Work Governance Index](Roadmap-Future-Work-Governance-Index.md) as the one-pass closeout for intake, charter, opening, and registry results. The index closes the future-work governance chain without reopening R7.
+After the registry passes, run the [Roadmap Future Work Governance Index](Roadmap-Future-Work-Governance-Index) as the one-pass closeout for intake, charter, opening, and registry results. The index closes the future-work governance chain without reopening R7.
 
-For executive status or future-phase planning, run the [Roadmap Governance Quickcheck](Roadmap-Governance-Quickcheck.md). It validates the R7.61 completion boundary and the future-work governance index together without adding another roadmap row.
+For executive status or future-phase planning, run the [Roadmap Governance Quickcheck](Roadmap-Governance-Quickcheck). It validates the R7.61 completion boundary and the future-work governance index together without adding another roadmap row.
 
 ## What Continues After Closeout
 

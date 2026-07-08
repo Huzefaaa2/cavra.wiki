@@ -2,7 +2,7 @@
 
 The roadmap intake gate keeps the public CAVRA roadmap from turning into an endless operating loop. It classifies incoming work before a roadmap row is added.
 
-Use it after [Phase 7 Roadmap Closeout](phase7-roadmap-closeout.md) whenever a new request could be confused with another R7 cycle.
+Use it after [Phase 7 Roadmap Closeout](Phase-7-Roadmap-Closeout) whenever a new request could be confused with another R7 cycle.
 
 ## What It Decides
 

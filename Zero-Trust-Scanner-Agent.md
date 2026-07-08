@@ -4,7 +4,7 @@ Last updated: 2026-07-08
 
 CAVRA zero-trust scanner agents run where sensitive AI assets already live: customer VPCs, private subnets, on-premises networks, containers, Kubernetes clusters, and air-gapped estates. The scanner emits metadata, hashes, risk scores, finding metadata, and evidence references only.
 
-R4.4 is public-repository complete. The closeout boundary is documented in [CAVRA Zero-Trust Scanner Agent R4.4 Closeout](Zero-Trust-Scanner-Agent-R4.4-Closeout.md). Real scanner packaging, private network placement, tenant routing, scanner credentials, firewall/private endpoint evidence, custody review logs, and production scanner operations remain deployment-specific evidence.
+R4.4 is public-repository complete. The closeout boundary is documented in [CAVRA Zero-Trust Scanner Agent R4.4 Closeout](Zero-Trust-Scanner-Agent-R4.4-Closeout). Real scanner packaging, private network placement, tenant routing, scanner credentials, firewall/private endpoint evidence, custody review logs, and production scanner operations remain deployment-specific evidence.
 
 It is built to prevent raw model bytes, model weights, training data, source code, prompt samples, file contents, credentials, or private artifacts from leaving the customer-controlled environment.
 

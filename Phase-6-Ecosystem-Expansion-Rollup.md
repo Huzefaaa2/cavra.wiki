@@ -53,10 +53,10 @@ Customer live closeout requires:
 
 Run with `--require-customer-live` only when those references are present.
 
-Related pages: [Benchmark SLO Regression Gates](Benchmark-SLO-Regression-Gates.md),
-[Generic Agent Adapter SDK And Action Taxonomy](Generic-Agent-Adapter-SDK-And-Action-Taxonomy.md),
-[AI Red-Team And Supply-Chain Gates](AI-Red-Team-And-Supply-Chain-Gates.md), and
-[Zero-Trust Reference Deployments](Zero-Trust-Reference-Deployments.md).
+Related pages: [Benchmark SLO Regression Gates](Benchmark-SLO-Regression-Gates),
+[Generic Agent Adapter SDK And Action Taxonomy](Generic-Agent-Adapter-SDK-And-Action-Taxonomy),
+[AI Red-Team And Supply-Chain Gates](AI-Red-Team-And-Supply-Chain-Gates), and
+[Zero-Trust Reference Deployments](Zero-Trust-Reference-Deployments).
 
 ## Roadmap Normalization
 

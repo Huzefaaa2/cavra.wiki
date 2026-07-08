@@ -6,7 +6,7 @@ CAVRA R4.1 introduces a public connector SDK contract and certification harness.
 
 This step does not certify the full priority connector backlog. That is R4.2. R4.1 provides the stable interface and validation path those provider connectors must pass.
 
-R4.1 is public-repository complete. The closeout boundary is documented in [CAVRA Connector SDK And Certification R4.1 Closeout](Connector-SDK-And-Certification-R4.1-Closeout.md). Provider-specific live sandbox logs, tenant credentials, partner onboarding evidence, support ownership records, and production connector run evidence remain R4.2 or deployment-specific evidence.
+R4.1 is public-repository complete. The closeout boundary is documented in [CAVRA Connector SDK And Certification R4.1 Closeout](Connector-SDK-And-Certification-R4.1-Closeout). Provider-specific live sandbox logs, tenant credentials, partner onboarding evidence, support ownership records, and production connector run evidence remain R4.2 or deployment-specific evidence.
 
 ## What Is Implemented
 

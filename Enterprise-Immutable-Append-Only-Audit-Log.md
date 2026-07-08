@@ -4,7 +4,7 @@ CAVRA R3.2 defines a public-safe immutable append-only audit log contract for En
 
 The audit log is separate from evidence bundles. Evidence bundles package reviewer and auditor artifacts for a session. The audit log is the continuous operating record of decisions, approvals, exports, failures, recovery actions, and administrative changes.
 
-R3.2 is public-repository complete. The closeout boundary is documented in [Enterprise Immutable Append-Only Audit Log R3.2 Closeout](Enterprise-Immutable-Append-Only-Audit-Log-R3.2-Closeout.md). Real immutable store identifiers, SIEM archive targets, alert histories, legal-hold records, tamper drill transcripts, recovery drill transcripts, auditor exports, tenant names, and customer evidence remain Managed or Enterprise evidence-room records.
+R3.2 is public-repository complete. The closeout boundary is documented in [Enterprise Immutable Append-Only Audit Log R3.2 Closeout](Enterprise-Immutable-Append-Only-Audit-Log-R3.2-Closeout). Real immutable store identifiers, SIEM archive targets, alert histories, legal-hold records, tamper drill transcripts, recovery drill transcripts, auditor exports, tenant names, and customer evidence remain Managed or Enterprise evidence-room records.
 
 ## Implemented Foundation
 

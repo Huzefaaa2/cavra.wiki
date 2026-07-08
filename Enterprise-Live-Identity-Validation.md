@@ -85,4 +85,4 @@ R2.1 is production-evidence complete only after a private or customer deployment
 
 The same `tenant_id` and `workspace_id` values become required inputs for R2.2 tenant persistence and isolation validation.
 
-See [Enterprise Identity R2.1 Closeout](Enterprise-Identity-R2.1-Closeout.md) for the public closeout boundary.
+See [Enterprise Identity R2.1 Closeout](Enterprise-Identity-R2.1-Closeout) for the public closeout boundary.

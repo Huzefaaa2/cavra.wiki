@@ -2,7 +2,7 @@
 
 The Managed and Enterprise operating announcement packet turns the operating release index into customer-safe communication. It proves that the announcement has approved public-safe sections, publication channels, owner approvals, evidence references, and redaction controls before CAVRA Managed or Enterprise Subscription is announced as operating release ready.
 
-Use it after the [Managed And Enterprise Operating Release Index](managed-enterprise-operating-release-index.md) is complete.
+Use it after the [Managed And Enterprise Operating Release Index](Managed-Enterprise-Operating-Release-Index) is complete.
 
 ## What It Proves
 

@@ -2,7 +2,7 @@
 
 The Managed and Enterprise steady-state handoff closes the launch operating chain after the stabilization report. It proves that CAVRA has moved out of cutover mode and into the normal Managed or Enterprise operating cadence with named owners, monitoring, support, customer success, AISPM review, and evidence custody.
 
-Use it after the [Managed And Enterprise Stabilization Report](managed-enterprise-stabilization-report.md) is complete.
+Use it after the [Managed And Enterprise Stabilization Report](Managed-Enterprise-Stabilization-Report) is complete.
 
 ## What It Proves
 

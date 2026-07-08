@@ -45,7 +45,7 @@ The common control planes are:
 
 ## Roadmap Boundary
 
-For the short executive view, read the [CAVRA Unified Enterprise Status Report](CAVRA-Unified-Enterprise-Status-Report.md).
+For the short executive view, read the [CAVRA Unified Enterprise Status Report](CAVRA-Unified-Enterprise-Status-Report).
 
 All numbered public roadmap rows currently in this tracker are `Completed` for
 their stated public-contract scope. The remaining work is not another R7

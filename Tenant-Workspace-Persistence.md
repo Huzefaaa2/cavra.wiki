@@ -172,7 +172,7 @@ Completed in the public R2.2 foundation:
 
 R2.2 is public-repository complete. The public code exposes and validates the tenant/workspace persistence contract, JSON and SQLite reference stores, tenant-scoped operational stores, Postgres/RLS contract, request-scoped session adapter, public-safe smoke harness, and sanitized live-style RLS smoke packet. Real Postgres runtime roles, DSNs, database hosts, backup details, and customer tenant data remain deployment-specific and belong in private Managed or Enterprise evidence rooms.
 
-See [Tenant Persistence R2.2 Closeout](Tenant-Persistence-R2.2-Closeout.md) for the completion boundary.
+See [Tenant Persistence R2.2 Closeout](Tenant-Persistence-R2.2-Closeout) for the completion boundary.
 
 Remaining Enterprise deployment work:
 

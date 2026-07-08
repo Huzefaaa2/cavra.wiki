@@ -2,7 +2,7 @@
 
 The Managed and Enterprise stabilization report closes the first post-cutover production window. It proves that the environment stayed healthy after activation, support and alert queues were triaged, rollback status was recorded, and customer-safe closeout evidence was archived.
 
-Use it after the [Managed And Enterprise Cutover Runbook](managed-enterprise-cutover-runbook.md) is complete.
+Use it after the [Managed And Enterprise Cutover Runbook](Managed-Enterprise-Cutover-Runbook) is complete.
 
 ## What It Proves
 

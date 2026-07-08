@@ -67,6 +67,6 @@ evidence from Docker Compose smoke tests, Helm rendering, Terraform validation,
 Azure what-if review, scanner operation, evidence export, tenant/workspace
 ownership, identity controls, private networking, and audit storage.
 
-Use this page with [Zero-Trust Scanner Agent](Zero-Trust-Scanner-Agent.md),
-[Azure Community Deployment](Azure-Community-SaaS-Deployment.md), and
-[Azure Trial And Enterprise Deployment](Azure-Trial-And-Enterprise-Deployment.md).
+Use this page with [Zero-Trust Scanner Agent](Zero-Trust-Scanner-Agent),
+[Azure Community Deployment](Azure-Community-SaaS-Deployment), and
+[Azure Trial And Enterprise Deployment](Azure-Trial-And-Enterprise-Deployment).

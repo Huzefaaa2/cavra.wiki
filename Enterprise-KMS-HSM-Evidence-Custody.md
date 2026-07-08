@@ -2,7 +2,7 @@
 
 CAVRA R3.1 defines a public-safe KMS/HSM evidence signing, key rotation, custody policy, revocation, and independent verifier readiness contract for Enterprise and Managed deployments.
 
-R3.1 is public-repository complete. The closeout boundary is documented in [Enterprise KMS/HSM Evidence Custody R3.1 Closeout](Enterprise-KMS-HSM-Evidence-Custody-R3.1-Closeout.md). Real KMS/HSM key identifiers, signer logs, operator approvals, custody exports, revocation transcripts, verifier handoff packets, provider account details, and tenant evidence remain Managed or Enterprise evidence-room records.
+R3.1 is public-repository complete. The closeout boundary is documented in [Enterprise KMS/HSM Evidence Custody R3.1 Closeout](Enterprise-KMS-HSM-Evidence-Custody-R3.1-Closeout). Real KMS/HSM key identifiers, signer logs, operator approvals, custody exports, revocation transcripts, verifier handoff packets, provider account details, and tenant evidence remain Managed or Enterprise evidence-room records.
 
 ## Implemented Foundation
 

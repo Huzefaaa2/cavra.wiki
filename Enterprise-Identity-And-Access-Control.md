@@ -136,4 +136,4 @@ python3 -m pytest tests/test_enterprise_identity.py tests/test_identity_referenc
 
 R2.1 is public-repository complete. The public code exposes and validates the Enterprise identity shape, runtime scoped approval enforcement, public-safe live identity validation packet, and sanitized live-style packet example. Real customer IdP, SAML bridge, SCIM worker, tenant directory, and break-glass audit evidence remains deployment-specific and belongs in private Managed or Enterprise evidence rooms.
 
-See [Enterprise Live Identity Validation](Enterprise-Live-Identity-Validation.md) for the packet format and [Enterprise Identity R2.1 Closeout](Enterprise-Identity-R2.1-Closeout.md) for the completion boundary.
+See [Enterprise Live Identity Validation](Enterprise-Live-Identity-Validation) for the packet format and [Enterprise Identity R2.1 Closeout](Enterprise-Identity-R2.1-Closeout) for the completion boundary.

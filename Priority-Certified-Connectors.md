@@ -4,7 +4,7 @@ Last updated: 2026-07-08
 
 CAVRA R4.2 adds a public-safe certified connector registry for the first priority provider wave. It builds on the R4.1 connector SDK and covers SCM, CI/CD, SIEM, ITSM, and ChatOps providers.
 
-R4.2 is public-repository complete. The closeout boundary is documented in [CAVRA Priority Certified Connectors R4.2 Closeout](Priority-Certified-Connectors-R4.2-Closeout.md). Tenant credentials, provider sandbox transcripts, firewall allowlisting, token rotation proof, support ownership, and production connector run evidence remain deployment-specific evidence.
+R4.2 is public-repository complete. The closeout boundary is documented in [CAVRA Priority Certified Connectors R4.2 Closeout](Priority-Certified-Connectors-R4.2-Closeout). Tenant credentials, provider sandbox transcripts, firewall allowlisting, token rotation proof, support ownership, and production connector run evidence remain deployment-specific evidence.
 
 ## Certified Provider Set
 

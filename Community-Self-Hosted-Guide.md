@@ -31,4 +31,4 @@ cavra version
 cavra demo before-the-agent-acts
 ```
 
-For Azure deployment, use [Azure Community Deployment](Azure-Community-SaaS-Deployment.md).
+For Azure deployment, use [Azure Community Deployment](Azure-Community-SaaS-Deployment).

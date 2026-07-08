@@ -2,7 +2,7 @@
 
 The Managed and Enterprise operating release index is the final public-safe index for the launch-to-operations chain. It proves that live validation, cutover, stabilization, steady-state handoff, evidence archive, and public-safe status sync have all been closed before CAVRA Managed or Enterprise Subscription is treated as operating release ready.
 
-Use it after the [Managed And Enterprise Steady-State Handoff](managed-enterprise-steady-state-handoff.md) is complete.
+Use it after the [Managed And Enterprise Steady-State Handoff](Managed-Enterprise-Steady-State-Handoff) is complete.
 
 ## What It Proves
 

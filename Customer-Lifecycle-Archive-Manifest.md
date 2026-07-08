@@ -6,7 +6,7 @@ rollup to immutable archive refs, retention controls, verifier refs, and audit
 handoff refs without publishing customer names, pricing, raw contracts, raw
 evidence, or private notes.
 
-It follows [Customer Lifecycle Executive Rollup](Customer-Lifecycle-Executive-Rollup.md).
+It follows [Customer Lifecycle Executive Rollup](Customer-Lifecycle-Executive-Rollup).
 
 ## Required Areas
 

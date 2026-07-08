@@ -407,8 +407,8 @@ The safest product statement is:
 
 ## Where To Go Next
 
-- Install and run CAVRA Community: [Install And Deploy CAVRA](Textbook-05-Install-And-Deploy-CAVRA.md)
-- Understand product boundaries: [Product Model, Licensing, And Capability Boundaries](Textbook-04-Editions-Licensing-And-Feature-Boundaries.md)
-- Learn the CLI: [CAVRA CLI Command Reference](Textbook-08-CAVRA-CLI-Command-Reference.md)
-- Study deployment patterns: [Operations, Integrations, And Deployment Patterns](Textbook-12-Operations-Integrations-And-Deployment-Patterns.md)
-- Continue to the closing chapter: [The Runtime Authority Revolution](Textbook-17-The-Runtime-Authority-Revolution.md)
+- Install and run CAVRA Community: [Install And Deploy CAVRA](Textbook-05-Install-And-Deploy-CAVRA)
+- Understand product boundaries: [Product Model, Licensing, And Capability Boundaries](Textbook-04-Editions-Licensing-And-Feature-Boundaries)
+- Learn the CLI: [CAVRA CLI Command Reference](Textbook-08-CAVRA-CLI-Command-Reference)
+- Study deployment patterns: [Operations, Integrations, And Deployment Patterns](Textbook-12-Operations-Integrations-And-Deployment-Patterns)
+- Continue to the closing chapter: [The Runtime Authority Revolution](Textbook-17-The-Runtime-Authority-Revolution)

@@ -14,7 +14,7 @@ R3.3 adds a public-safe contract for five required framework packs:
 
 The public repository includes representative clause mappings and deterministic finding-to-clause tests. Customer-specific control narratives, legal interpretations, and live evidence rooms remain deployment-specific Enterprise operating evidence.
 
-R3.3 is public-repository complete. The closeout boundary is documented in [CAVRA Enterprise Compliance Mapping Packs R3.3 Closeout](Enterprise-Compliance-Mapping-Packs-R3.3-Closeout.md). Customer-specific legal interpretations, approved exceptions, private AISPM findings, evidence-room references, and auditor handoff notes remain Managed or Enterprise deployment evidence.
+R3.3 is public-repository complete. The closeout boundary is documented in [CAVRA Enterprise Compliance Mapping Packs R3.3 Closeout](Enterprise-Compliance-Mapping-Packs-R3.3-Closeout). Customer-specific legal interpretations, approved exceptions, private AISPM findings, evidence-room references, and auditor handoff notes remain Managed or Enterprise deployment evidence.
 
 ## What Is Implemented
 

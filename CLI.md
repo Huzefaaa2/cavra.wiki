@@ -6,8 +6,8 @@ release operators, and evidence workflows.
 For every command and every option generated directly from Typer help output, use
 the authoritative reference:
 
-- [CAVRA Full CLI Reference](CLI-Reference.md)
-- [GitHub-style CAVRA CLI Manual](CLI-Manual.md)
+- [CAVRA Full CLI Reference](CLI-Reference)
+- [GitHub-style CAVRA CLI Manual](CLI-Manual)
 
 ## Core Command Families
 
@@ -87,7 +87,7 @@ cavra release roadmap-governance-quickcheck --repo-root . --require-live
 ## Notes
 
 - Use `--help` on any command for local help.
-- Use [CAVRA Full CLI Reference](CLI-Reference.md) for complete command options.
-- Use [GitHub-style CAVRA CLI Manual](CLI-Manual.md) when you want one page per command, similar to GitHub CLI manual pages.
-- Use [Public Documentation Map](Public-Documentation-Map.md) to find user guides,
+- Use [CAVRA Full CLI Reference](CLI-Reference) for complete command options.
+- Use [GitHub-style CAVRA CLI Manual](CLI-Manual) when you want one page per command, similar to GitHub CLI manual pages.
+- Use [Public Documentation Map](Public-Documentation-Map) to find user guides,
   release evidence, and archive material.

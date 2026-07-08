@@ -5,7 +5,7 @@ Enterprise renewal cycle has produced a sanitized, reviewable outcome without
 publishing customer names, pricing, contract terms, private notes, or raw
 evidence.
 
-It follows [Customer Renewal And Expansion Readiness](Customer-Renewal-And-Expansion-Readiness.md)
+It follows [Customer Renewal And Expansion Readiness](Customer-Renewal-And-Expansion-Readiness)
 and proves that the lifecycle can move from renewal readiness into outcome
 archive, expansion activation, and the next customer-success operating cycle.
 

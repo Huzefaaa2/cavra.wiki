@@ -50,5 +50,5 @@ The packet must not include secrets, passwords, tokens, connection strings, SMTP
 passwords, raw model data, training data, prompt samples, source code, customer
 data, tenant names, or email addresses.
 
-Use this page with [Phase 6 Ecosystem Expansion Rollup](Phase-6-Ecosystem-Expansion-Rollup.md)
+Use this page with [Phase 6 Ecosystem Expansion Rollup](Phase-6-Ecosystem-Expansion-Rollup)
 and the AISPM production readiness documentation.

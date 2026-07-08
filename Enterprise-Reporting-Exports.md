@@ -13,7 +13,7 @@ R3.4 adds a public-safe reporting export contract with four export lanes:
 
 The public repository generates sample artifacts and validates the contract. Production PDF rendering, workbook generation, tenant-scoped evidence rooms, recipient delivery, GRC upload, and approval workflows remain Enterprise deployment responsibilities.
 
-R3.4 is public-repository complete. The closeout boundary is documented in [CAVRA Enterprise Reporting Exports R3.4 Closeout](Enterprise-Reporting-Exports-R3.4-Closeout.md). Private tenant PDFs, BI workbooks, recipient delivery logs, GRC upload receipts, approval records, and evidence-room publication evidence remain Managed or Enterprise deployment evidence.
+R3.4 is public-repository complete. The closeout boundary is documented in [CAVRA Enterprise Reporting Exports R3.4 Closeout](Enterprise-Reporting-Exports-R3.4-Closeout). Private tenant PDFs, BI workbooks, recipient delivery logs, GRC upload receipts, approval records, and evidence-room publication evidence remain Managed or Enterprise deployment evidence.
 
 ## What Is Implemented
 

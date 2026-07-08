@@ -2,7 +2,7 @@
 
 The Managed and Enterprise operating release certificate is the customer-safe summary artifact for a completed launch-to-operations sequence. It references the operating chain result and records certificate sections, owner signoffs, public-safe claims, evidence custody, validity window, and next review without exposing private tenant or commercial material.
 
-Use it after the [Managed And Enterprise Operating Chain](managed-enterprise-operating-chain.md) is complete.
+Use it after the [Managed And Enterprise Operating Chain](Managed-Enterprise-Operating-Chain) is complete.
 
 ## What It Proves
 
